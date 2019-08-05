@@ -1,1 +1,1 @@
-Welcome to the kube-ovn wiki!
+欢迎关注 Kube-OVN!在这里我们将会收集 Kube-OVN 的使用教程，故障排查及其他相关资源。
