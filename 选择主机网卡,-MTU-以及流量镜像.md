@@ -2,7 +2,9 @@
 
 同时由于 geneve 作为 overlay 封装需要占据额外的 payload，Kube-OVN 在创建容器网卡时会根据选择网卡的 MTU 进行容器网卡的 MTU 调整，默认为主机网卡 MTU - 100。
 
-如果需要自定义宿主机网卡以及 MTU 可以通过更改 kube-ovn-cni daemonset 的启动参数来实现
+默认配置下 kube-ovn 会在每台机器创建一块 mirror0 的网卡，复制当前机器的所有容器网络流量，用户可以通过 tcpdump 及其他工具进行流量分析
+
+如果需要自定义宿主机网卡， MTU 并关闭流量镜像可以通过更改 kube-ovn-cni daemonset 的启动参数来实现
 ```yaml
       containers:
       - name: cni-server
@@ -14,4 +16,5 @@
         args:
           - --iface=eth1
           - --mtu=1333
+          - --mirror=false
 ```
