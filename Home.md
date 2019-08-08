@@ -7,7 +7,7 @@
     * [准备工作](https://github.com/alauda/kube-ovn/wiki/%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C)
     * [快速安装](https://github.com/alauda/kube-ovn/wiki/%E5%BF%AB%E9%80%9F%E5%AE%89%E8%A3%85)
     * [高可用安装](https://github.com/alauda/kube-ovn/wiki/%E9%AB%98%E5%8F%AF%E7%94%A8%E5%AE%89%E8%A3%85)
-    * 配置内置网络
+    * [配置内置网络](https://github.com/alauda/kube-ovn/wiki/%E9%85%8D%E7%BD%AE%E5%86%85%E7%BD%AE%E7%BD%91%E7%BB%9C)
     * 选择主机网卡及 MTU
     * 卸载
 * 子网
