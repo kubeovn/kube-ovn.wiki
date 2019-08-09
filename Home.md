@@ -13,7 +13,6 @@
 * 子网
     * [默认子网](https://github.com/alauda/kube-ovn/wiki/%E9%BB%98%E8%AE%A4%E5%AD%90%E7%BD%91)
     * [Node 子网](https://github.com/alauda/kube-ovn/wiki/Node-%E5%AD%90%E7%BD%91)
-    * 自定义子网
     * Namespace 绑定子网
     * 子网访问控制
     * 子网网关设置
