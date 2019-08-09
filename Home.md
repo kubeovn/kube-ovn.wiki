@@ -19,7 +19,7 @@
     * [Pod IP 直接对外暴露](https://github.com/alauda/kube-ovn/wiki/Pod-IP-%E7%9B%B4%E6%8E%A5%E5%AF%B9%E5%A4%96%E6%9A%B4%E9%9C%B2)
     * [IPv6 子网](https://github.com/alauda/kube-ovn/wiki/IPv6-%E5%AD%90%E7%BD%91)
 * 固定 IP
-    * Pod 固定 IP 和 Mac
+    * [Pod 固定 IP 和 Mac](https://github.com/alauda/kube-ovn/wiki/Pod-%E5%9B%BA%E5%AE%9A-IP-%E5%92%8C-Mac)
     * Deployment 固定 IP
     * Statefulset 固定 IP
     * IP 冲突检测
