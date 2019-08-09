@@ -13,7 +13,7 @@
 * 子网
     * [默认子网](https://github.com/alauda/kube-ovn/wiki/%E9%BB%98%E8%AE%A4%E5%AD%90%E7%BD%91)
     * [Node 子网](https://github.com/alauda/kube-ovn/wiki/Node-%E5%AD%90%E7%BD%91)
-    * 自定义子网
+    * [自定义子网](https://github.com/alauda/kube-ovn/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%AD%90%E7%BD%91)
     * 子网访问控制
     * 子网网关设置
     * Pod IP 直接对外暴露
