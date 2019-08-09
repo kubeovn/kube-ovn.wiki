@@ -20,7 +20,7 @@
     * [IPv6 子网](https://github.com/alauda/kube-ovn/wiki/IPv6-%E5%AD%90%E7%BD%91)
 * 固定 IP
     * [Pod 固定 IP 和 Mac](https://github.com/alauda/kube-ovn/wiki/Pod-%E5%9B%BA%E5%AE%9A-IP-%E5%92%8C-Mac)
-    * Deployment 固定 IP
+    * [Workload 固定 IP](https://github.com/alauda/kube-ovn/wiki/Workload-%E5%9B%BA%E5%AE%9A-IP)
     * Statefulset 固定 IP
     * IP 冲突检测
 * QoS 设置
