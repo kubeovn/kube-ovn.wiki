@@ -21,7 +21,7 @@
 * 固定 IP
     * [Pod 固定 IP 和 Mac](https://github.com/alauda/kube-ovn/wiki/Pod-%E5%9B%BA%E5%AE%9A-IP-%E5%92%8C-Mac)
     * [Workload 固定 IP](https://github.com/alauda/kube-ovn/wiki/Workload-%E5%9B%BA%E5%AE%9A-IP)
-    * Statefulset 固定 IP
+    * [Statefulset 固定 IP](https://github.com/alauda/kube-ovn/wiki/StatefulSet-%E5%9B%BA%E5%AE%9A-IP)
     * IP 冲突检测
 * QoS 设置
 * 流量镜像
