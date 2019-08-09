@@ -11,7 +11,8 @@
     * [选择主机网卡，MTU 以及流量镜像](https://github.com/alauda/kube-ovn/wiki/%E9%80%89%E6%8B%A9%E4%B8%BB%E6%9C%BA%E7%BD%91%E5%8D%A1,-MTU-%E4%BB%A5%E5%8F%8A%E6%B5%81%E9%87%8F%E9%95%9C%E5%83%8F)
     * [卸载](https://github.com/alauda/kube-ovn/wiki/%E5%8D%B8%E8%BD%BD)
 * 子网
-    * 默认子网
+    * [默认子网](https://github.com/alauda/kube-ovn/wiki/%E9%BB%98%E8%AE%A4%E5%AD%90%E7%BD%91)
+    * Node 子网
     * 自定义子网
     * Namespace 绑定子网
     * 子网访问控制
