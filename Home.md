@@ -23,5 +23,5 @@
     * [Workload 固定 IP](https://github.com/alauda/kube-ovn/wiki/Workload-%E5%9B%BA%E5%AE%9A-IP)
     * [Statefulset 固定 IP](https://github.com/alauda/kube-ovn/wiki/StatefulSet-%E5%9B%BA%E5%AE%9A-IP)
     * IP 冲突检测
-* QoS 设置
+* [QoS 设置](https://github.com/alauda/kube-ovn/wiki/QoS-%E8%AE%BE%E7%BD%AE)
 * 流量镜像
