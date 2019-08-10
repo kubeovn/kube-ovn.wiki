@@ -24,4 +24,4 @@
     * [Statefulset 固定 IP](https://github.com/alauda/kube-ovn/wiki/StatefulSet-%E5%9B%BA%E5%AE%9A-IP)
     * IP 冲突检测
 * [QoS 设置](https://github.com/alauda/kube-ovn/wiki/QoS-%E8%AE%BE%E7%BD%AE)
-* 流量镜像
+* [流量镜像](https://github.com/alauda/kube-ovn/wiki/%E6%B5%81%E9%87%8F%E9%95%9C%E5%83%8F)
