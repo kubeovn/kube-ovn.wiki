@@ -28,3 +28,7 @@
     * IP 冲突检测
 * [QoS 设置](https://github.com/alauda/kube-ovn/wiki/QoS-%E8%AE%BE%E7%BD%AE)
 * [流量镜像](https://github.com/alauda/kube-ovn/wiki/%E6%B5%81%E9%87%8F%E9%95%9C%E5%83%8F)
+
+# 性能测试
+***
+* 阿里云
