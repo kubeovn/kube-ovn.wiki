@@ -25,5 +25,6 @@ kubectl apply -f yamls/webhook.yaml
 
 使用
 ===
-webhook安装好后会自动拦截 Deployment/StatefulSet/DaemonSet/Pod 的创建/更新请求。
-对于annotation中指定的IP已经被使用的情况，会拦截创建/更新请求。若未被使用，则会将这个地址写入 logical_switch 的 exclude_ip 中，是得自动分配 IP 的 POD 不会使用到这个地址。
+webhook安装好后会自动拦截 Deployment/StatefulSet/DaemonSet/Pod 的创建/更新/删除请求。
+
+对于annotation中指定的IP已经被使用的情况，会拦截创建/更新/删除请求。若未被使用，则会将这个地址写入 logical_switch 的 exclude_ip 中，是得自动分配 IP 的 POD 不会使用到这个地址。直到删除时，再将这个IP地址释放出来。
