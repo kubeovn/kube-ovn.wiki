@@ -28,6 +28,7 @@ kubectl annotate --overwrite  pod nginx-74d5899f46-d7qkn ovn.kubernetes.io/ingre
 部署性能测试需要的容器
 ```yaml
 kind: DaemonSet
+apiVersion: apps/v1
 metadata:
   name: perf
   namespace: ls1
