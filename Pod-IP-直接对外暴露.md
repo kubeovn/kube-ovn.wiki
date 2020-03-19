@@ -24,6 +24,7 @@ spec:
 
 # 虚拟网络环境
 对于虚拟网络由于安全组或 conntrack 相关的限制，将容器网络的下一跳设置为集群内一台机器的做法，数据包可能会因为非对称路由的原因被 drop。
+
 在这种情况下推荐将 gatewayType 设置为 centralized 并设置对应 gatewayNode。外部访问容器需要将容器 cidr 的路由下一跳设置为 gatewayNode 机器，来避免非对称路由的限制
 
 
