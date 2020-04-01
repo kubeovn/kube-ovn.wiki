@@ -3,6 +3,13 @@
 
 微信交流群请加 liumengxinfly，并注明 Kube-OVN 和个人信息，谢谢
 
+# 视频教程
+[1.0发布网络研讨会](https://v.qq.com/x/page/j30739dja79.html)
+
+[基本架构和安装](https://v.qq.com/x/page/v0936t47r1u.html)
+
+[子网和固定IP的使用](https://v.qq.com/x/page/y09409nj75d.html)
+
 # 使用教程
 
 ***
