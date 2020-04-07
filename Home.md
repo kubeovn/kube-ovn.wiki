@@ -17,6 +17,7 @@
 ***
 * 安装
     * [准备工作](https://github.com/alauda/kube-ovn/wiki/%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C)
+    * [一键安装](https://github.com/alauda/kube-ovn/wiki/%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85)
     * [手动安装](https://github.com/alauda/kube-ovn/wiki/%E6%89%8B%E5%8A%A8%E5%AE%89%E8%A3%85)
     * [高可用安装](https://github.com/alauda/kube-ovn/wiki/%E9%AB%98%E5%8F%AF%E7%94%A8%E5%AE%89%E8%A3%85)
     * [配置内置网络](https://github.com/alauda/kube-ovn/wiki/%E9%85%8D%E7%BD%AE%E5%86%85%E7%BD%AE%E7%BD%91%E7%BB%9C)
