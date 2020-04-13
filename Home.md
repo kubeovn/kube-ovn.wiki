@@ -44,6 +44,7 @@
     * [流量镜像](https://github.com/alauda/kube-ovn/wiki/%E6%B5%81%E9%87%8F%E9%95%9C%E5%83%8F)
 * 升级步骤
     * [0.10 升级 1.0](https://github.com/alauda/kube-ovn/wiki/0.10-%E5%8D%87%E7%BA%A7-1.0)
+    * [1.0 升级 1.1](https://github.com/alauda/kube-ovn/wiki/1.0-%E5%8D%87%E7%BA%A7-1.1)
 # 性能测试
 ***
 * [阿里云](https://github.com/alauda/kube-ovn/wiki/阿里云测试)
