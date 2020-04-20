@@ -7,3 +7,64 @@
 目前 Geneve 或 Vlan 是一个全局选项，所有容器必须工作在相同的网络模式下，未来我们将会进行调整使得一个集群下两种网络模式的容器可以共存。
 
 ## 以 Vlan 模式安装 Kube-OVN
+
+1. 下载安装脚本
+
+```bash
+wget https://raw.githubusercontent.com/alauda/kube-ovn/master/dist/images/install.sh
+
+```
+2. 修改`install.sh`, 将 `NETWORK_TYPE` 设置为 `vlan`, `VLAN_INTERFACE_NAME` 设置为对应的主机网卡
+
+3. 运行安装脚本
+
+```bash
+bash install.sh
+```
+
+## 创建 Vlan 资源
+
+```bash
+apiVersion: kubeovn.io/v1
+kind: Vlan
+metadata:
+  name: product
+spec:
+  vlanId: 10
+```
+
+## 创建 Namespace
+
+```bash
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: product
+  labels:
+    name: product
+```
+
+## 创建 Subnet 并绑定 Vlan
+
+多个 Subnet 可以绑定到同一 Vlan
+
+```bash
+apiVersion: kubeovn.io/v1
+kind: Subnet
+metadata:
+  name: product
+spec:
+  cidrBlock: 10.100.0.0/16
+  default: false
+  gateway: 10.100.0.1
+  gatewayType: distributed
+  natOutgoing: true
+  vlan: product
+  namespaces:
+    - product
+```
+
+## 创建 pod
+```bash
+kubectl run samplepod --image=nginx --namespace=product
+```
