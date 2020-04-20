@@ -12,6 +12,7 @@
 
 [网络安全：ACL，QoS 和流量镜像](https://v.qq.com/x/page/j0944q31h8n.html)
 
+[监控，故障排查及周边工具](https://v.qq.com/x/page/j0947rsjzew.html)
 # 使用教程
 
 ***
