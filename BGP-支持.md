@@ -28,5 +28,5 @@ kubectl apply -f speaker.yaml
 kubectl annotate pod sample ovn.kubernetes.io/bgp=true
 
 # 禁用 BGP
-kubectl annotate pod perf-ovn-xzvd4 ovn.kubernetes.io/bgp-
+kubectl annotate pod sample ovn.kubernetes.io/bgp-
 ```
