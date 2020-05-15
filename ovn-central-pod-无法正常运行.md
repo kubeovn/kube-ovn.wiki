@@ -13,9 +13,10 @@
 ```
 
 修复方式：
-1. 记录 ovn-central 当前的实例数和所在机器，停掉 ovn-central
+1. 记录 ovn-central 和 kube-ovn-controller 当前的实例数和所在机器，停掉 ovn-central 和 kube-ovn-controller
 ```bash
 kubectl scale deployment -n kube-ovn --replicas=0 ovn-central
+kubectl scale deployment -n kube-ovn --replicas=0 kube-ovn-controller
 ```
 
 2. 删除所有 ovn-central 所在机器 /etc/origin/openvswitch 目录下的 db 数据
@@ -30,12 +31,17 @@ kubectl get mutatingwebhookconfigurations.admissionregistration.k8s.io metis -o 
 kubectl delete mutatingwebhookconfigurations.admissionregistration.k8s.io metis
 ```
 
-3. scale ovn-central 至之前的实例数
+3. scale ovn-central 至之前的实例数，并等待所有Pod ready
 ```bash
 kubectl scale deployment -n kube-ovn ovn-central --replicas=<XXX>
 ```
 
-4. 删除所有容器网络模式下的 Pod 进行重建
+4. sclae kube-ovn-controller 至之前的实例数，并等待所有 Pod Ready
+```bash
+kubectl scale deployment -n kube-ovn kube-ovn-controller --replicas=<XXX>
+```
+
+5. 删除所有容器网络模式下的 Pod 进行重建
 ```bash
 for ns in $(kubectl get ns --no-headers -o  custom-columns=NAME:.metadata.name); do
   for pod in $(kubectl get pod --no-headers -n "$ns" --field-selector spec.restartPolicy=Always -o custom-columns=NAME:.metadata.name,HOST:spec.hostNetwork | awk '{if ($2!="true") print $1}'); do
@@ -44,7 +50,7 @@ for ns in $(kubectl get ns --no-headers -o  custom-columns=NAME:.metadata.name);
 done
 ```
 
-5. 重建 metis 的 webhook
+6. 重建 metis 的 webhook
 删除掉 metis.yaml 中的 createionTimestamp,resourceVersion,seflLink,uid 等字段，进行重建
 ```bash
 kubectl apply -f metis.yaml
