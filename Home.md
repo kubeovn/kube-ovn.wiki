@@ -45,6 +45,7 @@
     * [QoS 设置](https://github.com/alauda/kube-ovn/wiki/QoS-%E8%AE%BE%E7%BD%AE)
     * [流量镜像](https://github.com/alauda/kube-ovn/wiki/%E6%B5%81%E9%87%8F%E9%95%9C%E5%83%8F)
     * [BGP 支持](https://github.com/alauda/kube-ovn/wiki/BGP-%E6%94%AF%E6%8C%81)
+    * [ovn-cnetral master 节点更换](https://github.com/alauda/kube-ovn/wiki/ovn-central-master-%E8%8A%82%E7%82%B9%E6%9B%B4%E6%8D%A2)
 * 升级步骤
     * [0.10 升级 1.0](https://github.com/alauda/kube-ovn/wiki/0.10-%E5%8D%87%E7%BA%A7-1.0)
     * [1.0 升级 1.1](https://github.com/alauda/kube-ovn/wiki/1.0-%E5%8D%87%E7%BA%A7-1.1)
