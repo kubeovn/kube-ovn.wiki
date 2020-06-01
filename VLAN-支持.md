@@ -1,4 +1,4 @@
-**Vlan 支持功能还在初期，使用方式未来可能会继续调整，欢迎大家反馈使用体验**
+**Vlan 功能在 1.2 版本开始支持，目前还在初期，使用方式未来可能会继续调整，欢迎大家反馈使用体验**
 
 默认情况下 OVN 使用 Geneve 对跨主机流量进行封装，在基础设施之上抽象出一层虚拟的 overlay 网络。对于性能和吞吐量敏感的场景，Kube-OVN 还支持 Vlan 模式的 underlay 网络，容器网络可以直接通过 vlan 接入物理交换机，达到更好的性能和吞吐量。
 
@@ -11,7 +11,7 @@
 1. 下载安装脚本
 
 ```bash
-wget https://raw.githubusercontent.com/alauda/kube-ovn/master/dist/images/install.sh
+wget https://raw.githubusercontent.com/alauda/kube-ovn/release-1.2/dist/images/install.sh
 
 ```
 2. 修改`install.sh`, 将 `NETWORK_TYPE` 设置为 `vlan`, `VLAN_INTERFACE_NAME` 设置为对应的主机网卡
