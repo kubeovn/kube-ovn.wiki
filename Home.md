@@ -49,6 +49,7 @@
 * 升级步骤
     * [0.10 升级 1.0](https://github.com/alauda/kube-ovn/wiki/0.10-%E5%8D%87%E7%BA%A7-1.0)
     * [1.0 升级 1.1](https://github.com/alauda/kube-ovn/wiki/1.0-%E5%8D%87%E7%BA%A7-1.1)
+    * [1.0 升级 1.2](https://github.com/alauda/kube-ovn/wiki/1.0-%E5%8D%87%E7%BA%A7-1.2)
 * 常见故障
     * [容器内无法访问 Service](https://github.com/alauda/kube-ovn/wiki/%E5%AE%B9%E5%99%A8%E5%86%85%E6%97%A0%E6%B3%95%E8%AE%BF%E9%97%AE-Service)
     * [ovn-central Pod 无法正常启动](https://github.com/alauda/kube-ovn/wiki/ovn-central-Pod-%E6%97%A0%E6%B3%95%E6%AD%A3%E5%B8%B8%E8%BF%90%E8%A1%8C)
