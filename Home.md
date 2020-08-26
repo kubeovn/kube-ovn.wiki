@@ -40,6 +40,7 @@
     * [Statefulset 固定 IP](https://github.com/alauda/kube-ovn/wiki/StatefulSet-%E5%9B%BA%E5%AE%9A-IP)
     * [IP 冲突检测](https://github.com/alauda/kube-ovn/wiki/IP%E5%86%B2%E7%AA%81%E6%A3%80%E6%B5%8B)
 * 运维操作
+    * [多集群网络互联](https://github.com/alauda/kube-ovn/wiki/%E5%A4%9A%E9%9B%86%E7%BE%A4%E7%BD%91%E7%BB%9C)
     * [Prometheus 和 Grafana 集成](https://github.com/alauda/kube-ovn/wiki/Prometheus-%E5%92%8C-Grafana-%E9%9B%86%E6%88%90)
     * [节点删除](https://github.com/alauda/kube-ovn/wiki/%E8%8A%82%E7%82%B9%E5%88%A0%E9%99%A4)
     * [QoS 设置](https://github.com/alauda/kube-ovn/wiki/QoS-%E8%AE%BE%E7%BD%AE)
