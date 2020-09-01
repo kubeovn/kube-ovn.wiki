@@ -11,7 +11,7 @@
 1. 下载安装脚本
 
 ```bash
-wget https://raw.githubusercontent.com/alauda/kube-ovn/release-1.2/dist/images/install.sh
+wget https://raw.githubusercontent.com/alauda/kube-ovn/release-1.4/dist/images/install.sh
 
 ```
 2. 修改`install.sh`, 将 `NETWORK_TYPE` 设置为 `vlan`, `VLAN_INTERFACE_NAME` 设置为对应的主机网卡
