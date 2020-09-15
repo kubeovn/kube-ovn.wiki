@@ -3,7 +3,7 @@
 ## 准备工作
 * 为了使用 OVN 的 L3 Gateway 能力，必须将一个单独的网卡接入 OVS 网桥中进行 Overlay 和 Underlay 网络的打通，主机必须有其他的网卡用于运维管理
 * 由于经过 NAT 后的数据包会直接进入 Underlay 网络，必须确认当前的网络架构下此类数据包可以安全通过
-* SNAT 和 EIP 功能目前不能喝集群互联网络功能同时使用
+* SNAT 和 EIP 功能目前不能和集群互联网络功能同时使用
 
 ## 使用步骤
 1. 创建 `ovn-external-gw-config` ConfigMap
