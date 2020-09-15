@@ -2,7 +2,8 @@
 
 默认情况下 OVN 使用 Geneve 对跨主机流量进行封装，在基础设施之上抽象出一层虚拟的 overlay 网络。对于性能和吞吐量敏感的场景，Kube-OVN 还支持 Vlan 模式的 underlay 网络，容器网络可以直接通过 vlan 接入物理交换机，达到更好的性能和吞吐量。
 
-为了使用 Vlan 模式，主机上需要有一块专门的网卡供容器网络使用，该网卡在交换机一端的端口需要工作在 trunk 模式下，来允许 802.1q 格式的数据包通过。
+为了使用 Vlan 模式，主机上需要有一块专门的网卡供容器网络使用。如果要支持多 VLAN 该网卡在交换机一端的端口需要工作在 trunk 模式下，来允许 802.1q 格式的数据包通过。
+如果只是做 Underlay 打通，不需要 VLAN 封装则交换机端口不需要特殊设置，而是需要将后续步骤中的 Kube-OVN 下的 VLAN ID 设置为 0，可达到类似 Macvlan 的效果。
 
 目前 Geneve 或 Vlan 是一个全局选项，所有容器必须工作在相同的网络模式下，未来我们将会进行调整使得一个集群下两种网络模式的容器可以共存。
 
@@ -14,7 +15,7 @@
 wget https://raw.githubusercontent.com/alauda/kube-ovn/release-1.4/dist/images/install.sh
 
 ```
-2. 修改`install.sh`, 将 `NETWORK_TYPE` 设置为 `vlan`, `VLAN_INTERFACE_NAME` 设置为对应的主机网卡
+2. 修改`install.sh`, 将 `NETWORK_TYPE` 设置为 `vlan`, `VLAN_INTERFACE_NAME` 设置为对应的主机网卡，`VLAN_ID` 设置为默认的 VLAN ID。如果 Subnet 没有默认指定 VLAN 则将会使用该默认 VLAN，当为 0 时不做 VLAN 封装，效果上类似 Macvlan 的 Underlay 模式。
 
 3. 运行安装脚本
 
@@ -22,7 +23,7 @@ wget https://raw.githubusercontent.com/alauda/kube-ovn/release-1.4/dist/images/i
 bash install.sh
 ```
 
-## 创建 Vlan 资源
+## 创建新的 Vlan 资源
 
 ```bash
 apiVersion: kubeovn.io/v1
