@@ -8,14 +8,16 @@ StatefulSet 和其他 Workload 相同可以使用 `ovn.kubernetes.io/ip_pool` �
 
 ## StatefulSet 样例
 ```yaml
-apiVersion: apps/v1beta1
+apiVersion: apps/v1
 kind: StatefulSet
 metadata:
   name: web
-  namespace: ls1
 spec:
   serviceName: "nginx"
   replicas: 2
+  selector:
+    matchLabels:
+      app: nginx
   template:
     metadata:
       labels:
@@ -24,6 +26,9 @@ spec:
       containers:
       - name: nginx
         image: nginx:alpine
+        ports:
+        - containerPort: 80
+          name: web
 ```
 
 可以尝试删除 StatefulSet 下 Pod 观察 Pod IP 变化信息
