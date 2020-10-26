@@ -17,7 +17,7 @@ spec:
     image: nginx:alpine
 ```
 
-在使用 annotation 定义 Pod IP/Mac 时需要注意一下几点：
+在使用 annotation 定义 Pod IP/Mac 时需要注意以下几点：
 1. 所使用的 IP/Mac 不能和已有的 IP/Mac 冲突
 2. IP 必须在所属子网的 CIDR 内
 3. 可以只指定 IP 或 Mac
