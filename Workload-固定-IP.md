@@ -26,7 +26,7 @@ spec:
         image: nginx:alpine
 ```
 
-对 Workload 使用固定 IP 需要注意一下几点：
+对 Workload 使用固定 IP 需要注意以下几点：
 1. `ovn.kubernetes.io/ip_pool` 中的 IP 应该属于所在子网的 CIDR 内
 2. `ovn.kubernetes.io/ip_pool` 中的 IP 不能和已使用的 IP 冲突
 3. 当 `ovn.kubernetes.io/ip_pool` 中的 IP 数量小于 replicas 数量时，多出的 Pod 将无法创建。你需要根据 Workload 的更新策略以及扩容规划调整 `ovn.kubernetes.io/ip_pool` 中 IP 的数量
