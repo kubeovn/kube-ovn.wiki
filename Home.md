@@ -34,6 +34,7 @@
     * [Pod IP 直接对外暴露](https://github.com/alauda/kube-ovn/wiki/Pod-IP-%E7%9B%B4%E6%8E%A5%E5%AF%B9%E5%A4%96%E6%9A%B4%E9%9C%B2)
     * [多网卡支持](https://github.com/alauda/kube-ovn/wiki/%E5%A4%9A%E7%BD%91%E5%8D%A1%E6%94%AF%E6%8C%81)
     * [IPv6 子网](https://github.com/alauda/kube-ovn/wiki/IPv6-%E5%AD%90%E7%BD%91)
+    * [Pod 绑定子网](https://github.com/alauda/kube-ovn/wiki/Pod-%E7%BB%91%E5%AE%9A-Subnet)
 * 固定 IP
     * [Pod 固定 IP 和 Mac](https://github.com/alauda/kube-ovn/wiki/Pod-%E5%9B%BA%E5%AE%9A-IP-%E5%92%8C-Mac)
     * [Workload 固定 IP](https://github.com/alauda/kube-ovn/wiki/Workload-%E5%9B%BA%E5%AE%9A-IP)
