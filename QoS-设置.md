@@ -45,7 +45,7 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: index.alauda.cn/alaudaorg/perf
+        image: kubeovn/perf
 ```
 
 进入其中一个 Pod 并开启 iperf3 server
