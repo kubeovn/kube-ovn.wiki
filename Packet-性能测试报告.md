@@ -4,8 +4,8 @@
 
 OS：CentOS 7.6.1810, Kernel  3.10.0-957.12.2.el7.x86_64
 
-Kubernetes：1.13.4, 3 个节点，master 上可运行工作负载，300 个背景Pod，每个节点 100 个 Pod，背景 Pod 无网络流量
+Kubernetes：1.19.3, 2 个节点，master 上可运行工作负载
 
-Kube-OVN: v0.7.0
+Kube-OVN: v1.5.1
 
 测试工具：iperf3
