@@ -21,7 +21,7 @@ Kube-OVN: v1.5.1
 ## TCP
 | 包大小 | Kube-OVN网络 | Host网络 | 带宽比 | Calico(IPIP) | 带宽比 |
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| 128K | 8.5bit/s | 9.4Gbit/s | 90% | 8.7Gbit/s | 92% |
+| 128K | 8.5Gbit/s | 9.4Gbit/s | 90% | 8.7Gbit/s | 92% |
 | 64K  | 8.4Gbit/s | 9.4Gbit/s | 89% | 8.7Gbit/s | 92% |
 | 32K  | 8.1Gbit/s | 9.4Gbit/s | 86% | 8.7Gbit/s | 92% |
 | 16K  | 8.0Gbit/s | 9.4Gbit/s | 85% | 8.4Gbit/s | 89% |
