@@ -5,7 +5,7 @@ Kube-OVN 提供了对应的 kubectl 插件，帮助用户可以快速的查询 o
 # 安装
 1. 获取 kubectl-ko 文件
 ```bash
-wget https://raw.githubusercontent.com/alauda/kube-ovn/v1.0.0/dist/images/kubectl-ko
+wget https://raw.githubusercontent.com/alauda/kube-ovn/release-1.5/dist/images/kubectl-ko
 ```
 
 2. 将文件移动到 $PATH 下的一个路径，例如 `/usr/local/bin`
