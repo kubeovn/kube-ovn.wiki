@@ -12,7 +12,7 @@
 1. 下载安装脚本
 
 ```bash
-wget https://raw.githubusercontent.com/alauda/kube-ovn/release-1.4/dist/images/install.sh
+wget https://raw.githubusercontent.com/alauda/kube-ovn/release-1.5/dist/images/install.sh
 
 ```
 2. 修改`install.sh`, 将 `NETWORK_TYPE` 设置为 `vlan`, `VLAN_INTERFACE_NAME` 设置为对应的主机网卡，`VLAN_ID` 设置为默认的 VLAN ID。如果 Subnet 没有默认指定 VLAN 则将会使用该默认 VLAN，当为 0 时不做 VLAN 封装，效果上类似 Macvlan 的 Underlay 模式。
