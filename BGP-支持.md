@@ -1,4 +1,4 @@
-v1.2 之后，Kube-OVN 支持将 Pod/Subnet IP 以 BGP 的路由协议向外进行广播。为了启用 BGP 相关功能需要安装 `kube-ovn-speaker` 并给需要对外广播 IP 的 Pod/Subnet 增加相应的 annotation。
+v1.6 之后，Kube-OVN 支持将 Pod/Subnet IP 以 BGP 的路由协议向外进行广播。为了启用 BGP 相关功能需要安装 `kube-ovn-speaker` 并给需要对外广播 IP 的 Pod/Subnet 增加相应的 annotation。
 
 ## 安装 kube-ovn-speaker
 
