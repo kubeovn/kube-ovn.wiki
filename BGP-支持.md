@@ -33,7 +33,7 @@ kubectl label nodes speaker-node-2 ovn.kubernetes.io/bgp=true
 
 ## 给 Pod/Subnet 增加对应 annotation
 
-如果需要 Pod IP 直接暴露，需要将所在子网的 `natOutgoing` 设置为 `false`
+如果需要 Pod IP 直接暴露，需要将所在子网的 `natOutgoing` 设置为 `false`, `gatewayType` 设置为 `distributed`
 
 ```bash
 # 开启 BGP
