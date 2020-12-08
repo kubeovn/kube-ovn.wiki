@@ -32,6 +32,9 @@ kubectl label nodes speaker-node-2 ovn.kubernetes.io/bgp=true
 *注意*：当多个节点被打 label 时，上层路由器或交换机需要支持多路径路由来完成 ECMP
 
 ## 给 Pod/Subnet 增加对应 annotation
+
+如果需要 Pod IP 直接暴露，需要将所在子网的 `natOutgoing` 设置为 `false`
+
 ```bash
 # 开启 BGP
 kubectl annotate pod sample ovn.kubernetes.io/bgp=true
