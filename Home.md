@@ -35,7 +35,7 @@
     * [多网卡支持](https://github.com/alauda/kube-ovn/wiki/%E5%A4%9A%E7%BD%91%E5%8D%A1%E6%94%AF%E6%8C%81)
     * [IPv6 子网](https://github.com/alauda/kube-ovn/wiki/IPv6-%E5%AD%90%E7%BD%91)
     * [Pod 绑定子网](https://github.com/alauda/kube-ovn/wiki/Pod-%E7%BB%91%E5%AE%9A-Subnet)
-    * [双栈配置](https://github.com/alauda/kube-ovn/wiki/Kube-OVN%E5%8F%8C%E6%A0%88%E9%80%82%E9%85%8D)
+    * [双栈配置](https://github.com/alauda/kube-ovn/wiki/%E5%8F%8C%E6%A0%88%E9%80%82%E9%85%8D)
 * 固定 IP
     * [Pod 固定 IP 和 Mac](https://github.com/alauda/kube-ovn/wiki/Pod-%E5%9B%BA%E5%AE%9A-IP-%E5%92%8C-Mac)
     * [Workload 固定 IP](https://github.com/alauda/kube-ovn/wiki/Workload-%E5%9B%BA%E5%AE%9A-IP)
