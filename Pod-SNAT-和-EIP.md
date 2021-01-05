@@ -14,8 +14,9 @@ metadata:
   name: ovn-external-gw-config
   namespace: kube-system
 data:
+  type: "centralized"                   # centralized or distributed
   enable-external-gw: "true"
-  external-gw-nodes: "kube-ovn-worker"  # NodeName in kubernetes which will act the overlay to underlay gateway functions
+  external-gw-nodes: "kube-ovn-worker"  # NodeName in kubernetes which will act the overlay to underlay gateway functions, if type is distributed no need set this field
   external-gw-nic: "eth1"               # The nic that will be bridged into ovs and act as overlay to underlay gateway
   nic-ip: "172.56.0.1/16"               # The ip and mask of the underlay physical gateway
   nic-mac: "16:52:f3:13:6a:25"          # The mac of the underlay physical gateway
