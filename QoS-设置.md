@@ -85,10 +85,10 @@ iperf Done.
 / #
 ```
 
-修改第一个 Pod 的出口带宽 QoS
+修改第一个 Pod 的入口带宽 QoS
 
 ```bash
-[root@node2 ~]# kubectl annotate --overwrite  pod perf-4n4gt -n ls1 ovn.kubernetes.io/egress_rate=30
+[root@node2 ~]# kubectl annotate --overwrite  pod perf-4n4gt -n ls1 ovn.kubernetes.io/ingress_rate=30
 ```
 
 再次从第二个 Pod 测试第一个 Pod 带宽
