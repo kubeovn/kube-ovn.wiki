@@ -5,6 +5,8 @@
 
 目前 Geneve 或 Vlan 是一个全局选项，所有容器必须工作在相同的网络模式下，未来我们将会进行调整使得一个集群下两种网络模式的容器可以共存。
 
+![topology](https://raw.githubusercontent.com/alauda/kube-ovn/master/docs/vlan-topolgy.png "vlan network topology")
+
 ## 以 Vlan 模式安装 Kube-OVN
 
 1. 下载安装脚本
