@@ -1,6 +1,6 @@
 1. 删除 Flannel CNI的配置
 
-新建脚本，将以下内容拷入，执行脚本，删除Flannel的配置信息
+新建脚本，将以下内容拷入，执行脚本，删除Flannel的配置信息。注意过滤条件 -lapp=galaxy 需要修改为适配自己情况的条件，或者直接查出来全部的Pod，分步骤执行命令。
 ```
 #!/usr/bin/env bash
 set -euo pipefail
