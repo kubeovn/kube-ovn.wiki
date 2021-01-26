@@ -25,7 +25,6 @@
     * [配置内置网络](https://github.com/alauda/kube-ovn/wiki/%E9%85%8D%E7%BD%AE%E5%86%85%E7%BD%AE%E7%BD%91%E7%BB%9C)
     * [选择主机网卡，MTU 以及流量镜像](https://github.com/alauda/kube-ovn/wiki/%E9%80%89%E6%8B%A9%E4%B8%BB%E6%9C%BA%E7%BD%91%E5%8D%A1,-MTU-%E4%BB%A5%E5%8F%8A%E6%B5%81%E9%87%8F%E9%95%9C%E5%83%8F)
     * [卸载](https://github.com/alauda/kube-ovn/wiki/%E5%8D%B8%E8%BD%BD)
-    * [Flannel切换kube-ovn](https://github.com/alauda/kube-ovn/wiki/Flannel-CNI%E5%88%87%E6%8D%A2%E4%B8%BAKube-OVN-CNI)
 * 子网
     * [默认子网](https://github.com/alauda/kube-ovn/wiki/%E9%BB%98%E8%AE%A4%E5%AD%90%E7%BD%91)
     * [Node 子网](https://github.com/alauda/kube-ovn/wiki/Node-%E5%AD%90%E7%BD%91)
@@ -61,6 +60,8 @@
     * [容器内无法访问 Service](https://github.com/alauda/kube-ovn/wiki/%E5%AE%B9%E5%99%A8%E5%86%85%E6%97%A0%E6%B3%95%E8%AE%BF%E9%97%AE-Service)
     * [ovn-central Pod 无法正常启动](https://github.com/alauda/kube-ovn/wiki/ovn-central-Pod-%E6%97%A0%E6%B3%95%E6%AD%A3%E5%B8%B8%E8%BF%90%E8%A1%8C)
     * [ovs-ovn Pod Crash定位](https://github.com/alauda/kube-ovn/wiki/%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E7%8E%AF%E5%A2%83ovs-ovn-Pod%E5%87%BA%E7%8E%B0Crash%E5%AE%9A%E4%BD%8D)
+* CNI切换
+    * [Flannel切换kube-ovn](https://github.com/alauda/kube-ovn/wiki/Flannel-CNI%E5%88%87%E6%8D%A2%E4%B8%BAKube-OVN-CNI)
 # 性能测试
 ***
 * [阿里云](https://github.com/alauda/kube-ovn/wiki/阿里云测试)
