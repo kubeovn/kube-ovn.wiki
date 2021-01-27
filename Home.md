@@ -62,6 +62,7 @@
     * [ovs-ovn Pod Crash定位](https://github.com/alauda/kube-ovn/wiki/%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E7%8E%AF%E5%A2%83ovs-ovn-Pod%E5%87%BA%E7%8E%B0Crash%E5%AE%9A%E4%BD%8D)
 * CNI切换
     * [Flannel切换kube-ovn](https://github.com/alauda/kube-ovn/wiki/Flannel-CNI%E5%88%87%E6%8D%A2%E4%B8%BAKube-OVN-CNI)
+    * [Calico切换kube-ovn](https://github.com/alauda/kube-ovn/wiki/Calico-CNI%E5%88%87%E6%8D%A2Kube-OVN-CNI)
 # 性能测试
 ***
 * [阿里云](https://github.com/alauda/kube-ovn/wiki/阿里云测试)
