@@ -60,6 +60,7 @@
     * [容器内无法访问 Service](https://github.com/alauda/kube-ovn/wiki/%E5%AE%B9%E5%99%A8%E5%86%85%E6%97%A0%E6%B3%95%E8%AE%BF%E9%97%AE-Service)
     * [ovn-central Pod 无法正常启动](https://github.com/alauda/kube-ovn/wiki/ovn-central-Pod-%E6%97%A0%E6%B3%95%E6%AD%A3%E5%B8%B8%E8%BF%90%E8%A1%8C)
     * [ovs-ovn Pod Crash定位](https://github.com/alauda/kube-ovn/wiki/%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E7%8E%AF%E5%A2%83ovs-ovn-Pod%E5%87%BA%E7%8E%B0Crash%E5%AE%9A%E4%BD%8D)
+    * [Pod 无法进入 Running 状态](https://github.com/alauda/kube-ovn/wiki/Pod-%E6%97%A0%E6%B3%95%E8%BF%9B%E5%85%A5-Running-%E7%8A%B6%E6%80%81)
 * CNI切换
     * [Flannel切换kube-ovn](https://github.com/alauda/kube-ovn/wiki/Flannel-CNI%E5%88%87%E6%8D%A2%E4%B8%BAKube-OVN-CNI)
     * [Calico切换kube-ovn](https://github.com/alauda/kube-ovn/wiki/Calico-CNI%E5%88%87%E6%8D%A2Kube-OVN-CNI)
