@@ -41,4 +41,4 @@ ovn0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1420
 
 # 配置 Node 子网
 
-Node 子网为安装时指定，创建后无法修改。如需安装时自定义 node 子网的 CIDR 等信息请参考[配置内置网络](https://github.com/alauda/kube-ovn/wiki/%E9%85%8D%E7%BD%AE%E5%86%85%E7%BD%AE%E7%BD%91%E7%BB%9C)
+Node 子网为安装时指定，创建后无法修改。如需安装时自定义 node 子网的 CIDR 等信息请参考[配置内置网络](https://github.com/kubeovn/kube-ovn/wiki/%E9%85%8D%E7%BD%AE%E5%86%85%E7%BD%AE%E7%BD%91%E7%BB%9C)
