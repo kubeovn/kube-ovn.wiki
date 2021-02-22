@@ -4,7 +4,7 @@ kube-ovn 可以通过安装 webhook 来拦截有冲突的固定IP的 Deployment/
 ===
 相对于其他webhook，作为基础网络插件的 webhook，安装稍显繁琐。因为webhook需要用https证书与apiserver通信，所以我们引入cert-manager来自动生成自签名证书。而默认情况下cert-manager又是非host网络模式启动，因此我们安装的顺序为先安装kube-ovn网络插件，再安装cert-manager，最后安装webhook。
 
-先参考[快速安装](https://github.com/alauda/kube-ovn/wiki/%E5%BF%AB%E9%80%9F%E5%AE%89%E8%A3%85)，安装好kube-ovn。
+先参考[快速安装](https://github.com/kubeovn/kube-ovn/wiki/%E5%BF%AB%E9%80%9F%E5%AE%89%E8%A3%85)，安装好kube-ovn。
 
 安装cert-manager
 ```
