@@ -5,7 +5,7 @@ v1.6 之后，Kube-OVN 支持将 Pod/Subnet IP 以 BGP 的路由协议向外进�
 1. 下载 `kube-ovn-speaker` yaml
 
 ```bash
-wget https://github.com/alauda/kube-ovn/blob/master/yamls/speaker.yaml
+wget https://github.com/kubeovn/kube-ovn/blob/master/yamls/speaker.yaml
 ```
 
 2. 修改 yaml 中的 args 部分配置
