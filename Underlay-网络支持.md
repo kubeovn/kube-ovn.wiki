@@ -25,3 +25,8 @@ EXCLUDE_IPS           排除范围，避免容易网段和物理网络已用 IP 
 ```bash
 bash install.sh
 ```
+
+## 容器创建
+可按正常容器创建方式进行创建，查看容器 IP 是否在规定范围内，以及容器是否可以和物理网络互通。
+
+如有固定 IP 需求，可参考 [Pod 固定IP 和 Mac](https://github.com/kubeovn/kube-ovn/wiki/Pod-%E5%9B%BA%E5%AE%9A-IP-%E5%92%8C-Mac)
