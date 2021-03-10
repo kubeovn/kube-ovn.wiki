@@ -1,3 +1,5 @@
+*Deprecated*: Webhook 功能暂时不能使用
+
 kube-ovn 可以通过安装 webhook 来拦截有冲突的固定IP的 Deployment/StatefulSet/DaemonSet/Pod 创建。
 
 安装 kube-ovn webhook
