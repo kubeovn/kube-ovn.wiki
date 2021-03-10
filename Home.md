@@ -42,7 +42,6 @@
     * [Pod 固定 IP 和 Mac](https://github.com/kubeovn/kube-ovn/wiki/Pod-%E5%9B%BA%E5%AE%9A-IP-%E5%92%8C-Mac)
     * [Workload 固定 IP](https://github.com/kubeovn/kube-ovn/wiki/Workload-%E5%9B%BA%E5%AE%9A-IP)
     * [Statefulset 固定 IP](https://github.com/kubeovn/kube-ovn/wiki/StatefulSet-%E5%9B%BA%E5%AE%9A-IP)
-    * [IP 冲突检测](https://github.com/kubeovn/kube-ovn/wiki/IP%E5%86%B2%E7%AA%81%E6%A3%80%E6%B5%8B)
 * 运维操作
     * [Pod SNAT 和 EIP](https://github.com/kubeovn/kube-ovn/wiki/Pod-SNAT-%E5%92%8C-EIP)
     * [多集群网络互联](https://github.com/kubeovn/kube-ovn/wiki/%E5%A4%9A%E9%9B%86%E7%BE%A4%E7%BD%91%E7%BB%9C)
