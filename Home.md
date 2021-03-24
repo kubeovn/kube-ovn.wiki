@@ -57,6 +57,7 @@
     * [1.0 升级 1.1](https://github.com/kubeovn/kube-ovn/wiki/1.0-%E5%8D%87%E7%BA%A7-1.1)
     * [1.0 升级 1.2](https://github.com/kubeovn/kube-ovn/wiki/1.0-%E5%8D%87%E7%BA%A7-1.2)
 * 常见故障
+    * [udp checksum 校验错误导致宿主机访问 SVC 概率性失败](https://github.com/kubeovn/kube-ovn/wiki/udp-checksum-%E6%A0%A1%E9%AA%8C%E9%94%99%E8%AF%AF%E5%AF%BC%E8%87%B4%E5%AE%BF%E4%B8%BB%E6%9C%BA%E8%AE%BF%E9%97%AE-SVC-%E6%A6%82%E7%8E%87%E6%80%A7%E5%A4%B1%E8%B4%A5)
     * [容器内无法访问 Service](https://github.com/kubeovn/kube-ovn/wiki/%E5%AE%B9%E5%99%A8%E5%86%85%E6%97%A0%E6%B3%95%E8%AE%BF%E9%97%AE-Service)
     * [ovn-central Pod 无法正常启动](https://github.com/kubeovn/kube-ovn/wiki/ovn-central-Pod-%E6%97%A0%E6%B3%95%E6%AD%A3%E5%B8%B8%E8%BF%90%E8%A1%8C)
     * [ovs-ovn Pod Crash定位](https://github.com/kubeovn/kube-ovn/wiki/%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E7%8E%AF%E5%A2%83ovs-ovn-Pod%E5%87%BA%E7%8E%B0Crash%E5%AE%9A%E4%BD%8D)
