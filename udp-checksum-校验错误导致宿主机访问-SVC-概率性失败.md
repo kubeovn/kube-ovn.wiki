@@ -15,6 +15,33 @@ SVC 的 Endpoint 为容器网络 Pod，从宿主机访问 SVC ClusterIP+Port 概
 [ 8703.388079] UDP: bad checksum. From 192.168.16.44:32102 to 192.168.16.45:6081 ulen 98
 ```
 
+对于麒麟 V10 操作系统 dmesg 中无法显示相关信息，通过 `netstat -us` 观察 `InCsumErrors` 计数器是否一直增加
+```bash
+# netstat -us
+IcmpMsg:
+    InType0: 22
+    InType3: 24
+    InType8: 117852
+    OutType0: 117852
+    OutType3: 29
+    OutType8: 22
+Udp:
+    3040636 packets received
+    0 packets to unknown port received.
+    4 packet receive errors
+    602 packets sent
+    0 receive buffer errors
+    0 send buffer errors
+    InCsumErrors: 4
+UdpLite:
+IpExt:
+    InBcastPkts: 10244
+    InOctets: 4446320361
+    OutOctets: 1496815600
+    InBcastOctets: 3095950
+    InNoECTPkts: 7683903
+```
+
 ## 解决方法
 关闭 Geneve 的 udp checksum 校验，修改 kube-system/kube-ovn-cni daemonset 的启动参数,将 `--encap-checksum=false`
 ```yaml
@@ -24,4 +51,10 @@ SVC 的 Endpoint 为容器网络 Pod，从宿主机访问 SVC ClusterIP+Port 概
         - --enable-mirror=false
         - --encap-checksum=false
         - --service-cluster-ip-range=10.96.0.0/12
+```
+
+关闭每个节点 ovn0 网卡的 tx offloading
+
+```bash
+ethtool -K ovn0 tx off
 ```
