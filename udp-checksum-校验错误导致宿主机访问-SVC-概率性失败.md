@@ -53,8 +53,9 @@ IpExt:
         - --service-cluster-ip-range=10.96.0.0/12
 ```
 
-关闭每个节点 ovn0 网卡的 tx offloading
+关闭每个节点 kube-ovn相关网卡的 tx offloading
 
 ```bash
 ethtool -K ovn0 tx off
+ethtool -K genev_sys_6081 tx off
 ```
