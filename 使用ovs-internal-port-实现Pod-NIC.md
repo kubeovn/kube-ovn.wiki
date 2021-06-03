@@ -6,11 +6,11 @@
 连接不同Namespace的介绍，可以参考[NetNs互联](http://www.opencloudblog.com/?p=66)
 
 # 配置方式
-在安装脚本中，提供了环境变量POD_NIC_TYPE，用于设置是使用veth-pair方式还是internal-port方式来实现Pod的网络管理。
+在安装脚本中，提供了环境变量POD_NIC_TYPE，用于设置是使用veth-pair方式还是internal-port方式来控制Pod的通信网卡实现方式。
 
 POD_NIC_TYPE 取值，可以设置为 "veth-pair" 或者 "internal-port"。
 
-在kube-ovn-controller的配置参数中，最后增加了pod-nic-type参数设置，默认使用veth-pair取值。
+在kube-ovn-controller的配置参数中，最后增加了pod-nic-type参数设置，默认使用"veth-pair"取值。
 
 ```
 containers:
