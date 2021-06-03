@@ -1,7 +1,8 @@
 # 背景
 通常情况下，CNI都是创建veth-pair来实现Pod与Node的流量互通。
 
-可以使用ovs internal-port来实现Pod中的网卡，实现Pod流量到主机流量。
+可以使用ovs internal-port来实现Pod中的网卡，实现Pod与Node的流量互通。
+
 连接不同Namespace的介绍，可以参考[NetNs互联](http://www.opencloudblog.com/?p=66)
 
 # 配置方式
