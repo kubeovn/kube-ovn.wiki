@@ -39,6 +39,8 @@
     * [双栈适配](https://github.com/kubeovn/kube-ovn/wiki/%E5%8F%8C%E6%A0%88%E9%80%82%E9%85%8D)
     * [VPC 使用](https://github.com/kubeovn/kube-ovn/wiki/%E7%94%A8%E6%88%B7%E8%87%AA%E5%AE%9A%E4%B9%89-VPC)
     * [join子网CIDR修改](https://github.com/kubeovn/kube-ovn/wiki/kube-ovn-join%E5%AD%90%E7%BD%91CIDR%E4%BF%AE%E6%94%B9)
+* Pod
+    * [Internal-Port实现Pod NIC](https://github.com/kubeovn/kube-ovn/wiki/%E4%BD%BF%E7%94%A8ovs-internal-port-%E5%AE%9E%E7%8E%B0Pod-NIC)
 * 固定 IP
     * [Pod 固定 IP 和 Mac](https://github.com/kubeovn/kube-ovn/wiki/Pod-%E5%9B%BA%E5%AE%9A-IP-%E5%92%8C-Mac)
     * [Workload 固定 IP](https://github.com/kubeovn/kube-ovn/wiki/Workload-%E5%9B%BA%E5%AE%9A-IP)
