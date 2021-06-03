@@ -5,6 +5,8 @@
 
 连接不同Namespace的介绍，可以参考[NetNs互联](http://www.opencloudblog.com/?p=66)
 
+从 kube-ovn v1.7.0 版本开始，支持使用 ovs internal-port 方式实现Pod通信网卡。
+
 # 配置方式
 在安装脚本中，提供了环境变量POD_NIC_TYPE，用于设置是使用veth-pair方式还是internal-port方式来控制Pod的通信网卡实现方式。
 
