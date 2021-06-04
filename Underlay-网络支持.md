@@ -9,7 +9,7 @@
 ## 安装方式
 1. 下载安装脚本
 ```bash
-wget https://raw.githubusercontent.com/kubeovn/kube-ovn/release-1.6/dist/images/install.sh
+wget https://raw.githubusercontent.com/kubeovn/kube-ovn/release-1.7/dist/images/install.sh
 ```
 
 2. 修改脚本中相应配置
