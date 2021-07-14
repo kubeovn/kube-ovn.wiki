@@ -7,6 +7,13 @@
 当前模式下需要宿主机将一块网卡桥接到 ovs bridge 中提供容器和物理网络直通的功能。~~该网卡桥接后无法用于主机间通信，因此宿主机需要有多网卡分别承担管理流量和容器流量~~。从 1.7.0 版本开始，Kube-OVN 会将网卡的 Mac 地址、IP 地址、路由以及 MTU 将转移或复制至对应的 OVS Bridge，以支持单网卡部署 Underlay 网络。OVS Bridge 名称格式为 `br-PROVIDER_NAME`，`PROVIDER_NAME` 为 Provider 网络名称（默认为 provider）。
 
 ## 安装方式
+
+在 1.7.0 及之前支持 Underlay 的版本中，使用 Underlay 网络需要在部署时指定网络模式为 `vlan` 或 `hybrid`，并配置其它相关参数。
+
+从 1.7.1 版本开始，Kube-OVN 内置混合模式支持，支持在同一个集群中动态创建/删除 Overlay 和 Underlay 网络。部署时指定的网络模式及相关参数只在默认子网中生效，网络模式不再支持 `hybrid` 选项。
+
+### 部署时指定网络模式
+
 1. 下载安装脚本
 ```bash
 wget https://raw.githubusercontent.com/kubeovn/kube-ovn/release-1.7/dist/images/install.sh
@@ -26,6 +33,77 @@ EXCLUDE_IPS           排除范围，避免容器网段和物理网络已用 IP 
 ```bash
 bash install.sh
 ```
+
+### 通过 CRD 动态创建 Underlay 网络
+
+#### 创建 ProviderNetwork
+
+创建如下 ProviderNetwork 并应用:
+
+```yml
+apiVersion: kubeovn.io/v1
+kind: ProviderNetwork
+metadata:
+  name: net1
+spec:
+  defaultInterface: eth1
+  customInterfaces:
+   - interface: eth2
+     nodes:
+       - node1
+  excludeNodes:
+    - node2
+```
+
+`defaultInterface` 为默认使用的物理网卡名称；`customInterfaces` 为可选项，可针对特定节点指定需要桥接的物理网卡；`excludeNodes` 也是可选项，用于指定不桥接物理网卡的节点。
+
+ProviderNetwork 创建成功后，各节点（除 excludeNodes 外）中会创建名为 br-net1（格式为 `br-NAME`）的 OVS 网桥，并将指定的物理网卡桥接至此网桥。
+
+`excludeNodes` 中的节点会被添加 `net1.provider-network.ovn.kubernetes.io/exclude=true` 标签，其它节点会被添加如下标签：
+
+| Key                                               | Value | 描述                                                 |
+| ------------------------------------------------- | ----- | ---------------------------------------------------- |
+| net1.provider-network.ovn.kubernetes.io/ready     | true  | 节点中的桥接工作已完成，ProviderNetwork 在节点中可用 |
+| net1.provider-network.ovn.kubernetes.io/interface | eth1  | 节点中被桥接的物理网卡的名称                         |
+| net1.provider-network.ovn.kubernetes.io/mtu       | 1500  | 节点中被桥接的物理网卡的 MTU                         |
+
+> 如果物理网卡上已经配置了 IP，则 IP 地址和网卡上的路由会被转移至 OVS 网桥。
+
+#### 创建 VLAN
+
+创建如下 VLAN 并应用：
+
+```yml
+apiVersion: kubeovn.io/v1
+kind: Vlan
+metadata:
+  name: vlan1
+spec:
+  id: 0
+  provider: net1
+```
+
+`id` 为 VLAN ID/Tag，`provider` 为需要使用的 ProviderNetwork 的名称。多个 VLAN 可以引用同一个 ProviderNetwork。
+
+#### 创建 Subnet
+
+示例如下：
+
+```yml
+apiVersion: kubeovn.io/v1
+kind: Subnet
+metadata:
+  name: subnet1
+spec:
+  cidrBlock: 172.17.0.0/16
+  gateway: 172.17.0.1
+  vlan: vlan1
+  natOutgoing: false
+  private: false
+  underlayGateway: true
+```
+
+将 `vlan` 的值指定为需要使用的 VLAN 名称即可。多个 Subnet 可以引用同一个 VLAN。
 
 ## 容器创建
 可按正常容器创建方式进行创建，查看容器 IP 是否在规定范围内，以及容器是否可以和物理网络互通。
