@@ -98,7 +98,6 @@ spec:
   cidrBlock: 172.17.0.0/16
   gateway: 172.17.0.1
   vlan: vlan1
-  natOutgoing: false
   private: false
   underlayGateway: true
 ```
