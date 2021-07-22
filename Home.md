@@ -32,6 +32,7 @@
     * [自定义子网](https://github.com/kubeovn/kube-ovn/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%AD%90%E7%BD%91)
     * [子网访问控制](https://github.com/kubeovn/kube-ovn/wiki/%E5%AD%90%E7%BD%91%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6)
     * [出网网关设置](https://github.com/kubeovn/kube-ovn/wiki/%E5%87%BA%E7%BD%91%E7%BD%91%E5%85%B3%E8%AE%BE%E7%BD%AE)
+    * [集中式子网网关NAT模式指定出网IP](https://github.com/kubeovn/kube-ovn/wiki/%E9%9B%86%E4%B8%AD%E5%BC%8F%E5%AD%90%E7%BD%91%E7%BD%91%E5%85%B3NAT%E6%A8%A1%E5%BC%8F%E6%8C%87%E5%AE%9A%E5%87%BA%E7%BD%91IP)
     * [Pod IP 直接对外暴露](https://github.com/kubeovn/kube-ovn/wiki/Pod-IP-%E7%9B%B4%E6%8E%A5%E5%AF%B9%E5%A4%96%E6%9A%B4%E9%9C%B2)
     * [多网卡支持](https://github.com/kubeovn/kube-ovn/wiki/%E5%A4%9A%E7%BD%91%E5%8D%A1%E6%94%AF%E6%8C%81)
     * [IPv6 子网](https://github.com/kubeovn/kube-ovn/wiki/IPv6-%E5%AD%90%E7%BD%91)
