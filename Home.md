@@ -1,7 +1,10 @@
 欢迎关注 Kube-OVN！
 在这里我们将会收集 Kube-OVN 的使用教程，故障排查及其他相关资源。
 
-加入微信社区交流群请填写 https://jinshuju.net/f/lyrEow
+微信用户扫码加小助手进入社区交流群，请注明 Kube-OVN
+
+
+![Image of wechat](https://raw.githubusercontent.com/kubeovn/kube-ovn/master/docs/wechat.png)
 
 # 视频教程
 [1.0发布网络研讨会](https://v.qq.com/x/page/j30739dja79.html)
