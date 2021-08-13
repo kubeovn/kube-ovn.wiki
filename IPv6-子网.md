@@ -9,20 +9,16 @@ kind: Subnet
 metadata:
   name: ipv6
 spec:
-  cidrBlock: 2001:4860::/32
-  excludeIps:
-  - 2001:4860::1
+  cidrBlock: 2001:4860::/112
   gateway: 2001:4860::1
-  gatewayType: distributed
-  namespaces: [ls2]
-  natOutgoing: false
-  private: false
-  protocol: "IPv6"
+  namespaces:
+  - ls2
 EOF
 ```
 
 # 创建 namespace 和 pod 验证子网生效
-```bash
+
+```shell
 [root@node2 yamls]# kubectl create ns ls2
 namespace/ls2 created
 [root@node2 yamls]# kubectl run nginx --image=nginx:alpine -n ls2

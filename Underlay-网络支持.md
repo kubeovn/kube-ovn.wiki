@@ -48,9 +48,9 @@ metadata:
 spec:
   defaultInterface: eth1
   customInterfaces:
-   - interface: eth2
-     nodes:
-       - node1
+    - interface: eth2
+      nodes:
+        - node1
   excludeNodes:
     - node2
 ```
@@ -100,8 +100,6 @@ spec:
   cidrBlock: 172.17.0.0/16
   gateway: 172.17.0.1
   vlan: vlan1
-  private: false
-  underlayGateway: true
 ```
 
 将 `vlan` 的值指定为需要使用的 VLAN 名称即可。多个 Subnet 可以引用同一个 VLAN。
