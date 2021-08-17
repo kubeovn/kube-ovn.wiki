@@ -5,7 +5,7 @@
 
 ~~目前 Geneve 或 Vlan 是一个全局选项，所有容器必须工作在相同的网络模式下，未来我们将会进行调整使得一个集群下两种网络模式的容器可以共存~~。
 
-**从 1.7.1 版本开始，Kube-OVN 支持动态创建 VLAN 网络，使用方法请参考 [Underlay-网络支持](./Underlay-网络支持.md)**。
+**从 1.7.1 版本开始，Kube-OVN 支持动态创建 VLAN 网络，使用方法请参考 [Underlay-网络支持](https://github.com/kubeovn/kube-ovn/wiki/Underlay-%E7%BD%91%E7%BB%9C%E6%94%AF%E6%8C%81)**。
 
 ![topology](https://raw.githubusercontent.com/kubeovn/kube-ovn/master/docs/vlan-topolgy.png "vlan network topology")
 
