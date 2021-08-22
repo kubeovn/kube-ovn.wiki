@@ -6,7 +6,8 @@
 
 # 使用步骤
 ## 1. 创建自定义 VPC
-```
+
+```yaml
 kind: Vpc
 metadata:
   name: test-vpc-1
@@ -22,8 +23,8 @@ spec: {}
 其中 `namespaces` 列表可以限定 VPC 内子网能够绑定的 Namespace，不设置则无限制
 
 ## 2. 创建子网
-```
----
+
+```yaml
 kind: Subnet
 apiVersion: kubeovn.io/v1
 metadata:
@@ -34,13 +35,7 @@ spec:
     - ns1
   cidrBlock: 10.0.1.0/24
   default: true
-  gatewayType: distributed
   natOutgoing: false
-  private: false
-  protocol: IPv4
-  provider: ovn
-  underlayGateway: false
- 
 ---
 kind: Subnet
 apiVersion: kubeovn.io/v1
@@ -49,23 +44,19 @@ metadata:
 spec:
   vpc: test-vpc-2
   cidrBlock: 10.0.1.0/24
-  default: false
-  gatewayType: distributed
   natOutgoing: false
-  private: false
-  protocol: IPv4
-  provider: ovn
-  underlayGateway: false
 ```
+
 以上示例中两个子网分别属于不同的VPC，所以可以使用相同的IP网段
 ## 3. 创建Pod
 参考 [Pod 绑定 Subnet](https://github.com/alauda/kube-ovn/wiki/Pod-%E7%BB%91%E5%AE%9A-Subnet)
-```
+
+```yaml
 apiVersion: v1
 kind: Pod
 metadata:
   annotations:
-    ovn.kubernetes.io/logical_switch: ne1
+    ovn.kubernetes.io/logical_switch: net1
   namespace: default
   name: vpc1-pod
 ---
@@ -73,13 +64,15 @@ apiVersion: v1
 kind: Pod
 metadata:
   annotations:
-    ovn.kubernetes.io/logical_switch: ne2
+    ovn.kubernetes.io/logical_switch: net2
   namespace: default
   name: vpc2-pod
 ```
+
 ## 自定义路由
 同时支持基于目标地址`policyDst`的静态路由和基于源地址`policySrc`的策略路由，用户根据需要对流量进行引导编排
-```
+
+```yaml
 kind: Vpc
 metadata:
   name: test-vpc-1
