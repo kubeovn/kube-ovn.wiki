@@ -25,7 +25,8 @@ data:
 2. 等待 Gateway 创建大约 1 分钟，检查 OVN 和 OVS 的状态
 
 检查 OVN-NB 状态, 确认 ovn-external 逻辑交换机存在，并且 ovn-cluster-ovn-external 逻辑路由器端口上绑定了正确的地址和 chassis
-```bash
+
+```shell
 [root@kube-ovn ~]# kubectl ko nbctl show
 switch 3de4cea7-1a71-43f3-8b62-435a57ef16a6 (ovn-external)
     port ln-ovn-external
@@ -42,7 +43,8 @@ router e1eb83ad-34be-4ed5-9a02-fcc8b1d357c4 (ovn-cluster)
 ```
 
 检查 OVS 状态，确认相应的网卡已经桥接进 OVS bridge
-```bash
+
+```shell
 [root@nrt1-x1 ~]# kubectl ko vsctl ${gateway node name} show
 e7d81150-7743-4d6e-9e6f-5c688232e130
     Bridge br-external
@@ -56,7 +58,9 @@ e7d81150-7743-4d6e-9e6f-5c688232e130
                 type: patch
                 options: {peer=patch-br-int-to-ln-ovn-external}
 ```
+
 3. 给 Pod 增加 SNAT 和 EIP 相关的注解
+
 ```yaml
 apiVersion: v1
 kind: Pod
@@ -69,7 +73,6 @@ spec:
   - name: snat-pod
     image: nginx:alpine
 ---
- 
 apiVersion: v1
 kind: Pod
 metadata:
@@ -81,4 +84,3 @@ spec:
   - name: eip-pod
     image: nginx:alpine
 ```
-

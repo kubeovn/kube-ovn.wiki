@@ -26,7 +26,7 @@ bash install.sh
 
 ## 创建新的 Vlan 资源
 
-```bash
+```yaml
 apiVersion: kubeovn.io/v1
 kind: Vlan
 metadata:
@@ -50,14 +50,13 @@ metadata:
 
 多个 Subnet 可以绑定到同一 Vlan
 
-```bash
+```yaml
 apiVersion: kubeovn.io/v1
 kind: Subnet
 metadata:
   name: product
 spec:
   cidrBlock: 10.100.0.0/16
-  default: false
   gateway: 10.100.0.1
   vlan: product
   namespaces:
@@ -65,6 +64,7 @@ spec:
 ```
 
 ## 创建 pod
+
 ```bash
 kubectl run samplepod --image=nginx --namespace=product
 ```
