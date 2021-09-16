@@ -9,6 +9,7 @@
 
 ```yaml
 kind: Vpc
+apiVersion: kubeovn.io/v1
 metadata:
   name: test-vpc-1
 spec:
@@ -16,6 +17,7 @@ spec:
   - ns1
 ---
 kind: Vpc
+apiVersion: kubeovn.io/v1
 metadata:
   name: test-vpc-2
 spec: {}
@@ -74,6 +76,7 @@ metadata:
 
 ```yaml
 kind: Vpc
+apiVersion: kubeovn.io/v1
 metadata:
   name: test-vpc-1
 spec:
