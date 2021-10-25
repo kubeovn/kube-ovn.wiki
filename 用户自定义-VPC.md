@@ -91,7 +91,3 @@ spec:
 
 # 自定义 VPC 使用限制
 - 自定义 VPC 内的网络和主机网络不能互通
-- 暂不提供 DNS/Service/Loadbalance 等 k8s 的组网功能
-- 暂不能使用 Eip/Snat 能力
-# 能力扩展建议
-结合 VPC 自定义路由以及 Multus 实现自定义网关，打通 VPC 和外部网络，社区相关工作也在进行中，敬请期待。
