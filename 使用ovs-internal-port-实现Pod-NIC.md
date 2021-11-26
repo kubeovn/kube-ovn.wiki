@@ -34,3 +34,18 @@ containers:
           - --default-vlan-id=$VLAN_ID
           - --pod-nic-type=$POD_NIC_TYPE
 ```
+# Pod 单独配置
+修改kube-ovn-controller deployment的args参数，会影响所有需要分配IP的Pod。针对单个Pod的设置，可以在创建Pod之前，在模板中为Pod添加annotation，指定NIC类型，然后创建Pod。
+
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  annotations:
+    ovn.kubernetes.io/pod_nic_type: internal-port
+  labels:
+    app: perf1
+  managedFields:
+  name: perf1-pod
+  namespace: default
+```
