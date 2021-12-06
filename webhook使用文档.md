@@ -2,7 +2,9 @@
 
 ## 前提
 webhook功能实现，需要使用cert-manager提供的证书，因此环境上需要先安装cert-manager
-。可以执行命令`kubectl apply -f https://github.com/jetstack/cert-manager/releases/download/v1.6.1/cert-manager.yaml`来安装cert-manager。
+。可以执行以下命令来安装cert-manager
+
+`kubectl apply -f https://github.com/jetstack/cert-manager/releases/download/v1.6.1/cert-manager.yaml`
 
 cert-manager的使用可以参考 [cert-manager](https://cert-manager.io/docs/installation/)。
 
