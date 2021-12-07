@@ -6,7 +6,7 @@
 linux-htb Qos是基于优先级的Qos设置。新增了一个CRD资源，用于设置Qos的优先级。
 CRD定义如下：
 
-```
+```yaml
 apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
