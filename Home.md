@@ -60,6 +60,7 @@
     * [BGP 支持](https://github.com/kubeovn/kube-ovn/wiki/BGP-%E6%94%AF%E6%8C%81)
     * [ovn-cnetral master 节点更换](https://github.com/kubeovn/kube-ovn/wiki/ovn-central-master-%E8%8A%82%E7%82%B9%E6%9B%B4%E6%8D%A2)
     * [恢复 ovn 数据库](https://github.com/kubeovn/kube-ovn/wiki/OVN-DB-%E6%81%A2%E5%A4%8D)
+    * [集成 F5 ECS](https://github.com/kubeovn.kube-ovn/wiki/)
 * 升级步骤
     * [平滑升级策略](https://github.com/kubeovn/kube-ovn/wiki/%E5%B9%B3%E6%BB%91%E5%8D%87%E7%BA%A7%E7%AD%96%E7%95%A5)
     * [0.10 升级 1.0](https://github.com/kubeovn/kube-ovn/wiki/0.10-%E5%8D%87%E7%BA%A7-1.0)
