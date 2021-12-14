@@ -13,13 +13,15 @@ Kube-OVN 的 Underlay 模式和 Macvlan 工作模式十分类似，在功能和�
 
 ## 硬件环境要求
 
-在 Underlay 模式下， OVS 将会桥接一块物理网卡到 OVS 内，并将数据包直接通过该物理网卡对外发送，L2/L3 层面的转发能力需要依赖底层网络设备。需要预先在底层网络设备配置对应的网关、Vlan 和安全策略等配置。
+在 Underlay 模式下， OVS 将会桥接一个节点网卡到 OVS 网桥，并将数据包直接通过该节点网卡对外发送，L2/L3 层面的转发能力需要依赖底层网络设备。需要预先在底层网络设备配置对应的网关、Vlan 和安全策略等配置。
 
 1. 对于 OpenStack 的 VM 环境，需要将对应网络端口的 `PortSecurity` 关闭
 2. 对于 VMware 的 vswtich 网络，需要将 `MAC Address Changes`, `Forged Transmits` 和 `Promiscuous Mode Operation` 设置为 `allow`
 3. 共有云，例如 AWS、GCE、阿里云等由于不支持用户自定义 Mac 无法支持 Underlay 模式网络
 4. Kube-OVN 启动容器时会通过 icmp 协议检查网关的连通性，底层网关需要能够响应 icmp 请求
 5. 对于 Service 访问流量，Pod 会将数据包首先发送至网关，网关需要有能将数据包转发会本网段的能力
+
+> 从 1.9.0 版本开始，Kube-OVN 使用 ARP 协议探测 IPv4 网关的连通性，不再要求 IPv4 网关响应 ICMP 请求。
 
 对于管理网和容器网使用同一个网卡的情况下，Kube-OVN 会将网卡的 Mac 地址、IP 地址、路由以及 MTU 将转移或复制至对应的 OVS Bridge，以支持单网卡部署 Underlay 网络。OVS Bridge 名称格式为 `br-PROVIDER_NAME`，`PROVIDER_NAME` 为 Provider 网络名称（默认为 provider）。
 
@@ -74,19 +76,19 @@ spec:
 
 **注意：ProviderNetwork 资源名称的长度不得超过 12。**
 
-`defaultInterface` 为默认使用的物理网卡名称；`customInterfaces` 为可选项，可针对特定节点指定需要桥接的物理网卡；`excludeNodes` 也是可选项，用于指定不桥接物理网卡的节点。
+`defaultInterface` 为默认使用的节点网卡名称；`customInterfaces` 为可选项，可针对特定节点指定需要使用的网卡；`excludeNodes` 也是可选项，用于指定不桥接网卡的节点。
 
-ProviderNetwork 创建成功后，各节点（除 excludeNodes 外）中会创建名为 br-net1（格式为 `br-NAME`）的 OVS 网桥，并将指定的物理网卡桥接至此网桥。
+ProviderNetwork 创建成功后，各节点（除 excludeNodes 外）中会创建名为 br-net1（格式为 `br-NAME`）的 OVS 网桥，并将指定的节点网卡桥接至此网桥。
 
 `excludeNodes` 中的节点会被添加 `net1.provider-network.ovn.kubernetes.io/exclude=true` 标签，其它节点会被添加如下标签：
 
 | Key                                               | Value | 描述                                                 |
 | ------------------------------------------------- | ----- | ---------------------------------------------------- |
 | net1.provider-network.ovn.kubernetes.io/ready     | true  | 节点中的桥接工作已完成，ProviderNetwork 在节点中可用 |
-| net1.provider-network.ovn.kubernetes.io/interface | eth1  | 节点中被桥接的物理网卡的名称                         |
-| net1.provider-network.ovn.kubernetes.io/mtu       | 1500  | 节点中被桥接的物理网卡的 MTU                         |
+| net1.provider-network.ovn.kubernetes.io/interface | eth1  | 节点中被桥接的网卡的名称                             |
+| net1.provider-network.ovn.kubernetes.io/mtu       | 1500  | 节点中被桥接的网卡的 MTU                             |
 
-> 如果物理网卡上已经配置了 IP，则 IP 地址和网卡上的路由会被转移至 OVS 网桥。
+> 如果节点网卡上已经配置了 IP，则 IP 地址和网卡上的路由会被转移至对应的 OVS 网桥。
 
 #### 创建 VLAN
 
@@ -162,6 +164,8 @@ spec:
 
 ![外部访问](./underlay-traffic-5.jpg)
 
+> 节点与 Pod 之间的通信大体上也遵循此逻辑。
+
 #### 总览
 
 ![总览](./underlay-traffic-6.jpg)
@@ -181,3 +185,21 @@ Kube-OVN 为每个 Kubernetes Service 在每个子网的逻辑交换机上配置
 #### 同节点不同子网
 
 ![同节点不同子网](./underlay-traffic-9.png)
+
+#### 使用逻辑网关
+
+从 1.9.0 版本开始，Kube-OVN 支持在 Underlay 模式的子网中配置使用逻辑网关。若要使用此功能，设置子网的 `spec.logicalGateway` 为 `true` 即可：
+
+```yml
+apiVersion: kubeovn.io/v1
+kind: Subnet
+metadata:
+  name: subnet1
+spec:
+  cidrBlock: 172.17.0.0/16
+  gateway: 172.17.0.1
+  vlan: vlan1
+  logicalGateway: true
+```
+
+开启此功能后，Pod 不使用外部网关，而是使用 Kube-OVN 创建的逻辑路由器（Logical Router）。对于跨网段通信，由逻辑路由器进行转发。
