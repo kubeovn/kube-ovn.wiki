@@ -148,6 +148,8 @@ spec:
 
 ![同节点不同子网](./underlay-traffic-3.jpg)
 
+> 此处 br-provider-1 和 br-provider-2 可以是同一个 OVS 网桥，即多个不同子网可以使用同一个 Provider Network。
+
 #### 跨节点不同子网
 
 数据包经由节点网卡进入外部网络，由外部交换机及路由器进行交换和路由转发。
