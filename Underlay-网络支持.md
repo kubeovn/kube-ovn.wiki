@@ -125,3 +125,57 @@ spec:
 可按正常容器创建方式进行创建，查看容器 IP 是否在规定范围内，以及容器是否可以和物理网络互通。
 
 如有固定 IP 需求，可参考 [Pod 固定IP 和 Mac](https://github.com/kubeovn/kube-ovn/wiki/Pod-%E5%9B%BA%E5%AE%9A-IP-%E5%92%8C-Mac)
+
+## 流量拓扑
+
+### 通过 Pod IP 访问
+
+#### 同节点同子网
+
+![同节点同子网](./underlay-traffic-1.jpg)
+
+内部逻辑交换机直接交换数据包，不进入外部物理网络。
+
+#### 跨节点同子网
+
+![跨节点同子网](./underlay-traffic-2.jpg)
+
+数据包经由物理网卡进入外部物理交换机，由物理交换机进行交换。
+
+#### 同节点不同子网
+
+![同节点不同子网](./underlay-traffic-3.jpg)
+
+数据包经由物理网卡进入外部物理网络，由物理交换机及路由器进行交换和路由转发。
+
+#### 跨节点不同子网
+
+![跨节点不同子网](./underlay-traffic-4.jpg)
+
+数据包经由物理网卡进入外部物理网络，由物理交换机及路由器进行交换和路由转发。
+
+#### 外部访问
+
+![外部访问](./underlay-traffic-5.jpg)
+
+数据包经由物理网卡进入外部物理网络，由物理交换机及路由器进行交换和路由转发。
+
+#### 总览
+
+![总览](./underlay-traffic-6.jpg)
+
+#### VLAN 总览
+
+![VLAN 总览](./underlay-traffic-7.jpg)
+
+### 通过 Service IP 访问
+
+Kube-OVN 为每个 Kubernetes Service 在每个子网的逻辑交换机上配置了负载均衡。当 Pod 通过访问 Service IP 访问其它 Pod 时，会构造一个目的地址为 Service IP、目的 MAC 地址为网关 MAC 地址的网络包。网络包进入逻辑交换机后，负载均衡会对网络包进行拦截和 DNAT 处理，将目的 IP 和端口修改为 Service 对应的某个 Endpoint 的 IP 和端口。由于逻辑交换机并未修改网络包的二层目的 MAC 地址，网络包在进入物理交换机后仍然会送到物理网关，此时需要物理网关对网络包进行转发。
+
+#### 同节点同子网
+
+![同节点同子网](./underlay-traffic-8.png)
+
+#### 同节点不同子网
+
+![同节点不同子网](./underlay-traffic-9.png)
