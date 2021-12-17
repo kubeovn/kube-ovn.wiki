@@ -4,7 +4,7 @@
 微信用户扫码加小助手进入社区交流群，请注明 Kube-OVN
 
 
-![Image of wechat](https://raw.githubusercontent.com/kubeovn/kube-ovn/master/docs/wechat.png)
+![Image of wechat](https://raw.githubusercontent.com/kubeovn/kube-ovn/master/docs/wechat.jpg)
 
 # 视频教程
 [1.0发布网络研讨会](https://v.qq.com/x/page/j30739dja79.html)
