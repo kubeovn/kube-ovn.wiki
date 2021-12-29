@@ -1,7 +1,7 @@
 
 Kube-OVN已经支持了Vpc的实现，具体配置可以参考 [Vpc配置](https://github.com/kubeovn/kube-ovn/blob/master/docs/vpc.md)。
 
-自定义vpc可以通过vpc-nat-gw 网关访问外网。对于默认vpc ovn-cluster,也可以配置vpc-nat-gw网关，实现其他vpc对默认vpc的访问。
+自定义vpc可以通过vpc-nat-gw 网关访问外网。对于默认vpc ovn-cluster，也可以配置vpc-nat-gw网关，实现其他vpc对默认vpc的访问。
 
 首先确认环境上满足以下条件：
 1. 安装了multus-cni和macvlan cni，这是vpc-nat-gw 网关pod创建附加网卡的前提。
@@ -93,6 +93,6 @@ vpc-nat-gw-default-cb7b9677f-q6sbg               1/1     Running   0          17
 apple@appledeMacBook-Pro ovn-test %
 ```
 
-在默认Vpc ovn-cluster下，不需要添加到网关pod的自定义路由。默认 Vpc的子网之间，在创建时已经添加了路由信息，可以实现网络互通。
+在默认Vpc ovn-cluster下，不需要添加到网关Pod的自定义路由。默认 Vpc的子网之间，在创建时已经添加了路由信息，可以实现网络互通。
 
-在自定义Vpc下，访问默认Vpc中的pod时，实际是访问的Pod的Eip地址，这点跟访问自定义Vpc中的pod是一样的。
+在自定义Vpc下，访问默认Vpc中的Pod时，实际是访问的Pod的Eip地址，这点跟访问自定义Vpc中的Pod是一样的。
