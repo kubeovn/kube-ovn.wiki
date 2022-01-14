@@ -59,7 +59,8 @@
     * [QoS 设置](https://github.com/kubeovn/kube-ovn/wiki/QoS-%E8%AE%BE%E7%BD%AE)
     * [流量镜像](https://github.com/kubeovn/kube-ovn/wiki/%E6%B5%81%E9%87%8F%E9%95%9C%E5%83%8F)
     * [BGP 支持](https://github.com/kubeovn/kube-ovn/wiki/BGP-%E6%94%AF%E6%8C%81)
-    * [ovn-cnetral master 节点更换](https://github.com/kubeovn/kube-ovn/wiki/ovn-central-master-%E8%8A%82%E7%82%B9%E6%9B%B4%E6%8D%A2)
+    * [ovn-central master 节点更换](https://github.com/kubeovn/kube-ovn/wiki/ovn-central-master-%E8%8A%82%E7%82%B9%E6%9B%B4%E6%8D%A2)
+    * [更换 master 节点](https://github.com/kubeovn/kube-ovn/wiki/更换-master-节点)
     * [恢复 ovn 数据库](https://github.com/kubeovn/kube-ovn/wiki/OVN-DB-%E6%81%A2%E5%A4%8D)
     * [集成 F5 ECS](https://github.com/kubeovn/kube-ovn/wiki/1.F5-CES-%E9%9B%86%E6%88%90)
 * 升级步骤
