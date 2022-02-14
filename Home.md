@@ -64,10 +64,7 @@
     * [恢复 ovn 数据库](https://github.com/kubeovn/kube-ovn/wiki/OVN-DB-%E6%81%A2%E5%A4%8D)
     * [集成 F5 ECS](https://github.com/kubeovn/kube-ovn/wiki/1.F5-CES-%E9%9B%86%E6%88%90)
 * 升级步骤
-    * [平滑升级策略](https://github.com/kubeovn/kube-ovn/wiki/%E5%B9%B3%E6%BB%91%E5%8D%87%E7%BA%A7%E7%AD%96%E7%95%A5)
-    * [0.10 升级 1.0](https://github.com/kubeovn/kube-ovn/wiki/0.10-%E5%8D%87%E7%BA%A7-1.0)
-    * [1.0 升级 1.1](https://github.com/kubeovn/kube-ovn/wiki/1.0-%E5%8D%87%E7%BA%A7-1.1)
-    * [1.0 升级 1.2](https://github.com/kubeovn/kube-ovn/wiki/1.0-%E5%8D%87%E7%BA%A7-1.2)
+    * [Kube-OVN 升级文档](https://github.com/kubeovn/kube-ovn/wiki/Kube-OVN-%E5%8D%87%E7%BA%A7)
 * 常见故障
     * [udp checksum 校验错误导致宿主机访问 SVC 概率性失败](https://github.com/kubeovn/kube-ovn/wiki/udp-checksum-%E6%A0%A1%E9%AA%8C%E9%94%99%E8%AF%AF%E5%AF%BC%E8%87%B4%E5%AE%BF%E4%B8%BB%E6%9C%BA%E8%AE%BF%E9%97%AE-SVC-%E6%A6%82%E7%8E%87%E6%80%A7%E5%A4%B1%E8%B4%A5)
     * [容器内无法访问 Service](https://github.com/kubeovn/kube-ovn/wiki/%E5%AE%B9%E5%99%A8%E5%86%85%E6%97%A0%E6%B3%95%E8%AE%BF%E9%97%AE-Service)
