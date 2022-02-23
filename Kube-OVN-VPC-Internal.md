@@ -6,11 +6,12 @@ Kube-OVN 引入了多租户 VPC 级别的网络概念，用户可以在 K8s 中�
 
 ![VPC-拓扑](https://user-images.githubusercontent.com/1189736/155272627-ce53809b-c9a6-4d0b-bdee-906dc9c73e7c.png)
 
-
 ## VPC 实现
 
-## 自定义路由实现
+Kube-OVN 内 VPC CRD 的实现对应于 OVN 内部的逻辑路由器，K8s 侧的每一个 VPC 资源对应 OVN 内的一个逻辑路由器。不同的逻辑路由器之间默认没有任何连接，用来实现租户间的逻辑隔离。该 VPC 下的所有子网，网关，路由等逻辑网络设备均和该逻辑路由器相连。逻辑路由器实现虚拟的路由和三层转发等功能
 
 ## 子网实现
+
+
 
 ## NAT Gateway/ EIP/ LB 实现
