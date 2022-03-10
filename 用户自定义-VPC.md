@@ -110,7 +110,7 @@ metadata:
   namespace: kube-system
 data:
   image: 'kubeovn/vpc-nat-gateway:v1.9.1'  # vpc网关pod使用的镜像
-  enable-vpc-nat-gw: true                  # 'true' for enable, 'false' for disable
+  enable-vpc-nat-gw: 'true'                  # 'true' for enable, 'false' for disable
   nic: eth1                                # 连接物理网络的网卡，macvlan依赖这个网卡来创建附属网卡
 ```
 
