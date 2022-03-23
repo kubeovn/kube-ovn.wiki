@@ -235,6 +235,8 @@ dynamic-7d8d7874f5-8v4jd   1/1     Running   0          4h42m   2.2.0.3   kube-o
 dynamic-7d8d7874f5-fcccl   1/1     Running   0          4h42m   2.2.0.2   kube-ovn-worker          <none>           <none>
 apple@bogon ovn-test %
 ```
+### 配置ACL
+
 修改private子网的信息，添加acl参数
 ```
 spec:
