@@ -256,6 +256,8 @@ root@kube-ovn-control-plane:/kube-ovn# ovn-nbctl acl-list  private
   to-lport  2022 (ip4.src==10.16.0.12 && ip4.dst==2.2.0.3) reject
 root@kube-ovn-control-plane:/kube-ovn#
 ```
+match参数，需要手动编写，符合OVN SB DB中Logical_Flow的描述。
+
 2. 测试ACL功能
 
 exec到default namespace下的Pod中，测试到test namespace下Pod的联通性
