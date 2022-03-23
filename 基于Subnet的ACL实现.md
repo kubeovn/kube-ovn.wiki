@@ -212,7 +212,7 @@ spec:
 新增的ACL为数组参数，对象内容包含一条ACL配置必须的参数。
 
 # 测试验证
-1. 创建子网和测试Pod
+### 创建子网和测试Pod
  
 创建不同的子网和测试Pod，分别分配不同子网的地址
 
@@ -258,7 +258,7 @@ root@kube-ovn-control-plane:/kube-ovn#
 ```
 match参数，需要手动编写，符合OVN SB DB中Logical_Flow的描述。
 
-2. 测试ACL功能
+### 测试ACL功能
 
 exec到default namespace下的Pod中，测试到test namespace下Pod的联通性
 ```
