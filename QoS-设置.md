@@ -80,7 +80,7 @@ latency 为设置的pod流量延迟参数，取值为整形数值，单位为ms�
 
 limit 为qdisc队列可容纳的最大数据包数，取值为整形数值，例如1000。
 
-loss 为设置的报文丢包概率，取值为float类型，例如取值为0.2，则为设置20%的丢包概率。
+loss 为设置的报文丢包概率，取值为float类型，取值范围在0-100之间，例如取值为20，则为设置20%的丢包概率。
 
 # 注意
 linux-htb QoS 和 linux-netem QoS 是两种类型的Qos，同一个Pod不能同时支持两种类型的Qos，因此需要注意annotation设置不要冲突，不能出现两种Qos annotation同时设置的情况。
