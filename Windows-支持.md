@@ -37,7 +37,7 @@ Install-WindowsFeature -Name containers
 
 #### 安装 kubeadm 和 kubelet
 
-在 Windows 节点中执行 [PrepareNode.ps1](../dist/windows/PrepareNode.ps1)，安装 `kubeadm` and `kubelet`。示例如下：
+在 Windows 节点中执行 [PrepareNode.ps1](https://github.com/kubeovn/kube-ovn/blob/master/dist/windows/PrepareNode.ps1)，安装 `kubeadm` and `kubelet`。示例如下：
 
 ```ps1
 .\PrepareNode.ps1 -KubernetesVersion v1.22.9 -ContainerRuntime Docker
@@ -85,7 +85,7 @@ Running  ovs-vswitchd  Open vSwitch Service
 .\install.ps1 -KubeConfig C:\k\admin.conf -ApiServer https://192.168.140.180:6443 -ServiceCIDR 10.96.0.0/12
 ```
 
-安装脚本详细参数说明请参考 [install.ps1](../dist/windows/install.ps1)。
+安装脚本详细参数说明请参考 [install.ps1](https://github.com/kubeovn/kube-ovn/blob/master/dist/windows/install.ps1)。
 
 默认情况下, Kube-OVN 使用节点 IP 所在的网卡作为隧道接口。如果需要使用其它网卡，需要在安装前给节点添加指定的 Annotation，如 `ovn.kubernetes.io/tunnel_interface=Ethernet1`。
 
