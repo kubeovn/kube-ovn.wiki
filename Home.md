@@ -22,6 +22,7 @@
     * [准备工作](https://github.com/kubeovn/kube-ovn/wiki/%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C)
     * [一键安装](https://github.com/kubeovn/kube-ovn/wiki/%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85)
     * [手动安装](https://github.com/kubeovn/kube-ovn/wiki/%E6%89%8B%E5%8A%A8%E5%AE%89%E8%A3%85)
+    * [Windows 支持](https://github.com/kubeovn/kube-ovn/wiki/Windows-%E6%94%AF%E6%8C%81)
     * [Underlay 网络支持](https://github.com/kubeovn/kube-ovn/wiki/Underlay-%E7%BD%91%E7%BB%9C%E6%94%AF%E6%8C%81)
     * [高可用安装](https://github.com/kubeovn/kube-ovn/wiki/%E9%AB%98%E5%8F%AF%E7%94%A8%E5%AE%89%E8%A3%85)
     * [配置内置网络](https://github.com/kubeovn/kube-ovn/wiki/%E9%85%8D%E7%BD%AE%E5%86%85%E7%BD%AE%E7%BD%91%E7%BB%9C)
@@ -80,12 +81,12 @@
 
 # 功能列表
 
-| 功能 | 介绍 | 
-| ------ | ------ |
-| 开源	 | Apache2.0 |
-| 子网 | 1. 支持 namespace 和子网绑定<br> 2. 每个子网可以有自己的 CIDR，网关，网络策略和出网网关设置 <br>3. 子网可保留 IP 不被容器使用 <br>4. 支持 IPv6 子网，容器可获得 IPv6 地址 <br>5. 分布式虚拟交换机/路由器，数据平面无单点 |
-| 固定IP | 1. Pod 支持固定 IP/Mac <br>2. Workload 类型（deployment/statefulset/daemonset/job） 可以通过 ippool 固定 IP <br>3. StatefulSet 支持 IP 复用，StatefulSet 生命周期内，Pod 按名字复用 IP 信息（可第一次随机分配，分配后生命周期内固定） |
-| 出网方式 | 1. 分布式网关，每个机器作为当前机器上容器的出网网关，开启 NAT 的情况下出网地址为容器所在机器地址 <br>2. 集中式网关，每个子网可以指定集群中的某台机器作为出网网关，开启 NAT 的情况下出网地址为网关机器地址<br> 3. 容器地址直接对外暴露，关闭 NAT 控制，容器 IP 直接对外，需要在外部路由器上加一条静态路由将容器网段流量引入集群内任意一台机器<br> 5. 集中式网关 active-backup 模式高可用|
-| 安全 | 1. 支持 Kubernetes NetworkPolicy，使用 ovs 流表实现，不需要 iptables <br> 2. 支持子网级别的网络控制，简化使用<br>3. 支持双向带宽 QoS 控制，可以动态更改 Pod 出入网络带宽<br>4. 启用 port security，避免 IP 和 Mac spoofing<br>5. 流量镜像，可将所有容器网络间通信流量复制，方便之后做审计和故障排查|
-| 部署 |1. CentOS 7.5/7.6 /Ubuntu 16.04/ Ubuntu 18.04 <br> 2. Kubernetes >= 1.11 <br>3. OVN 集群模式高可用<br> 4. 控制器高可用<br> 5. 控制平面升级不影响数据平面<br> 6. kubespray/kubeasz集成|
-| 其他 | 1. 流表实现 Service 降低 iptable 使用 <br> 2. 主机网卡选择支持 <br>3. 容器网卡 MTU 设置<br> 4. kubectl 插件检测网络状态 |
+| 功能     | 介绍                                                                                                                                                                                                                                                                                                                                                                                    |
+| -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 开源     | Apache2.0                                                                                                                                                                                                                                                                                                                                                                               |
+| 子网     | 1. 支持 namespace 和子网绑定<br> 2. 每个子网可以有自己的 CIDR，网关，网络策略和出网网关设置 <br>3. 子网可保留 IP 不被容器使用 <br>4. 支持 IPv6 子网，容器可获得 IPv6 地址 <br>5. 分布式虚拟交换机/路由器，数据平面无单点                                                                                                                                                                |
+| 固定IP   | 1. Pod 支持固定 IP/Mac <br>2. Workload 类型（deployment/statefulset/daemonset/job） 可以通过 ippool 固定 IP <br>3. StatefulSet 支持 IP 复用，StatefulSet 生命周期内，Pod 按名字复用 IP 信息（可第一次随机分配，分配后生命周期内固定）                                                                                                                                                   |
+| 出网方式 | 1. 分布式网关，每个机器作为当前机器上容器的出网网关，开启 NAT 的情况下出网地址为容器所在机器地址 <br>2. 集中式网关，每个子网可以指定集群中的某台机器作为出网网关，开启 NAT 的情况下出网地址为网关机器地址<br> 3. 容器地址直接对外暴露，关闭 NAT 控制，容器 IP 直接对外，需要在外部路由器上加一条静态路由将容器网段流量引入集群内任意一台机器<br> 5. 集中式网关 active-backup 模式高可用 |
+| 安全     | 1. 支持 Kubernetes NetworkPolicy，使用 ovs 流表实现，不需要 iptables <br> 2. 支持子网级别的网络控制，简化使用<br>3. 支持双向带宽 QoS 控制，可以动态更改 Pod 出入网络带宽<br>4. 启用 port security，避免 IP 和 Mac spoofing<br>5. 流量镜像，可将所有容器网络间通信流量复制，方便之后做审计和故障排查                                                                                     |
+| 部署     | 1. CentOS 7.5/7.6 /Ubuntu 16.04/ Ubuntu 18.04 <br> 2. Kubernetes >= 1.11 <br>3. OVN 集群模式高可用<br> 4. 控制器高可用<br> 5. 控制平面升级不影响数据平面<br> 6. kubespray/kubeasz集成                                                                                                                                                                                                   |
+| 其他     | 1. 流表实现 Service 降低 iptable 使用 <br> 2. 主机网卡选择支持 <br>3. 容器网卡 MTU 设置<br> 4. kubectl 插件检测网络状态                                                                                                                                                                                                                                                                 |
