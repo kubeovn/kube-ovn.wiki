@@ -173,7 +173,7 @@ rm -rf /etc/origin/ovn/ /var/run/ovn/ /etc/ovn
 ```bash
 kubectl label node gateway kube-ovn/role-
 kubectl scale deployment -n kube-system ovn-central --replicas=2
-kubectl set env deployment/ovn-central -n kube-system OVN_DB_IPS="192.168.50.134,192.168.50.112"
+kubectl set env deployment/ovn-central -n kube-system ~~OVN_DB_IPS~~ NODE_IPS="192.168.50.134,192.168.50.112"
 kubectl rollout status deployment/ovn-central -n kube-system 
 ```
 
