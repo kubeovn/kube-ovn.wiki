@@ -8,7 +8,7 @@
 ```yaml
       containers:
       - name: cni-server
-        image: "index.alauda.cn/alaudak8s/kube-ovn-cni:v0.6.0"
+        image: "kubeovn/kube-ovn:v1.10.0"
         imagePullPolicy: Always
         command:
           - sh
