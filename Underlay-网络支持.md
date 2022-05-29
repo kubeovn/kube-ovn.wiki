@@ -36,7 +36,7 @@ Kube-OVN 的 Underlay 模式和 Macvlan 工作模式十分类似，在功能和�
 
 1. 下载安装脚本
 ```bash
-wget https://raw.githubusercontent.com/kubeovn/kube-ovn/release-1.9/dist/images/install.sh
+wget https://raw.githubusercontent.com/kubeovn/kube-ovn/release-1.10/dist/images/install.sh
 ```
 
 2. 修改脚本中相应配置
