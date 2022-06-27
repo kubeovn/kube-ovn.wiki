@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 Kube-OVN已经支持了Vpc的实现，具体配置可以参考 [Vpc配置](https://github.com/kubeovn/kube-ovn/blob/master/docs/vpc.md)。
 
 目前CoreDNS服务只能在默认的Vpc ovn-cluster下访问，自定义Vpc下无法访问到CoreDNS服务，可以通过手动配置来实现自定义Vpc对CoreDNS服务的访问。通过创建vpc-nat-gw实例，可以为默认Vpc ovn-cluster 创建网关Pod，通过网关Pod将CoreDNS服务暴露出去。

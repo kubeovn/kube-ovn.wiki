@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 在 Kubernetes 的网络规范中，要求 Node 可以和所有的 Pod 直接通信。为了达到这个目的 Kube-OVN 创建了一个 join 子网，并在每个 Node 节点创建了一块虚拟网卡 ovn0 接入 join 子网，通过该网络完成主机和 Pod 之间的网络互通。
 
 # 查看 Node 子网

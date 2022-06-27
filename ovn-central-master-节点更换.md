@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 ovn-central 默认运行在 `kube-ovn/role=master` 节点上，通过 raft 协议组成集群保证数据库一致性。
 
 如果需要更换运行节点，请注意不要一次更换大于一半的节点数，否则将出现数据丢失情况。

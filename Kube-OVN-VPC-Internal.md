@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 Kube-OVN 利用了 OVN/OVS 提供的网络虚拟化和编排能力，将 SDN 的能力引入到 Kubernetes 中。
 
 ## 网络拓扑

@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 本测试主要在阿里云上进行，测试在物理机环境下使用 Kube-OVN 容器网络的性能表现，测试指标为 HOST 网络模式,Calico IPIP 和 Kube-OVN 网络模式网络吞吐量的比较。
 
 机器环境：Packet 达拉斯区 s1.large.x86，2 * Intel Xeon E5-2620V4 @2.1GHz，128GB 内存 2* 10Gbps NIC

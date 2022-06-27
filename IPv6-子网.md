@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 Kube-OVN 本身支持一个集群内同时存在 IPv4 和 IPv6 的子网，但是由于 Kubernetes 控制平面的一些限制，如果 Pod 网络协议和 Kubernetes 控制平面不一致，则服务发现等功能无法正常工作。我们建议在使用 IPv6 子网前，将 Kubernetes 的控制平面也设置为 IPv6 协议，以免遇到一些网络方面的问题。
 
 # 创建 IPv6 子网

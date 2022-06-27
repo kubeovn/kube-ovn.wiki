@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 Kube-OVN 提供了对应的 kubectl 插件，帮助用户可以快速的查询 ovn 数据库，tracing 数据链路，并对某个容器进行 tcpdump。
 
 *注意*：kubectl 插件需要 kubernetes >=1.12 版本支持

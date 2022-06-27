@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 在v1.9.0版本之前，Kube-OVN 可以通过 Pod 上的 annotation `ovn.kubernetes.io/ingress_rate` 和 `ovn.kubernetes.io/egress_rate` 来控制 Pod 的双向带宽，其单位为 `Mbit/s`。我们可以在创建时设定 QoS 也可以在 Pod 运行时通过更改 annotation 来动态调整 QoS。
 
 从v1.9.0版本开始，Kube-OVN开始支持linux-htb和linux-netem类型的QoS设置。其中linux-htb是基于优先级的Qos设置，linux-netem是模拟设备干扰丢包等的Qos设置。

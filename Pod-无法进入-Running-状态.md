@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 kubectl describe pod 查看最近的错误事件信息，可看到如下几种错误信息
 
 1. `no address allocated to pod , please see kube-ovn-controller logs to find errors`

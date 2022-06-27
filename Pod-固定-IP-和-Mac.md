@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 Kube-OVN 默认会根据 Pod 所在 Namespace 所属的子网中分配 IP 和 Mac。如果用户需要指定 IP/Mac 可以在创建 Pod 时通过 annotation 来定义所需的 IP/Mac。
 
 # 固定 IP 和 Mac 的示例 

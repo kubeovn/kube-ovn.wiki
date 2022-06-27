@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 从v1.9.0版本开始，Kube-OVN重新提供了webhook功能，用于Subnet和固定IP地址的校验。
 
 ## 前提

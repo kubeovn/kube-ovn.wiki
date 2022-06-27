@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 1. 删除 Flannel CNI的配置
 
 新建脚本，将以下内容拷入，执行脚本，删除Flannel的配置信息。注意过滤条件 -lapp=galaxy 需要修改为适配自己情况的条件，或者直接查出来全部的Flannel Pod，分步骤执行命令。

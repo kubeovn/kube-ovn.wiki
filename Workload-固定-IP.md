@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 Kube-OVN 支持通过 annotation `ovn.kubernetes.io/ip_pool` 给 Workload（Deployment/StatefulSet/DaemonSet/Job/CronJob）设置固定 IP。Workload 下的 Pod 会自动选择 `ovn.kubernetes.io/ip_pool` 中指定的 IP 并保证不会冲突。
 
 # Deployment 固定 IP 示例

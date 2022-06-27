@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 # 背景
 目前有细粒度实现ACL的需求，要求基于Kube-OVN Subnet提供ACL的配置，实现ACL的精细化管理。
 

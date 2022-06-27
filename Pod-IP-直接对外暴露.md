@@ -1,3 +1,5 @@
+> Wiki 下的中文文档将不在维护，请访问我们最新的[中文文档网站](https://kubeovn.github.io/docs/)，获取最新的文档更新。
+
 在 Kube-OVN 中可以通过静态路由方式将 Pod IP 直接对外暴露。在这种情况下 Pod 所在的子网需要将 natOutgoing 设为 false，关闭出网的 nat 映射。
 
 同时需要检查主机节点 iptable 的 Forward 链中是否有 drop 规则，ovn0 网卡以及默认出网网卡需要放开 forward。
